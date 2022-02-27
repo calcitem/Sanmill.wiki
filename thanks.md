@@ -40,6 +40,10 @@ Tas Turul
 
 [Diego](https://github.com/sguinetti)
 
+### Portuguese
+
+[Vitor Henrique](https://github.com/vitorhcl)
+
 ### Finnish (WIP)
 
 [justina colmena](https://github.com/justinacolmena)

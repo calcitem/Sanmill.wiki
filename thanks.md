@@ -44,6 +44,10 @@ Tas Turul
 
 [Vitor Henrique](https://github.com/vitorhcl)
 
+### Korean
+
+[Nariri](https://hosted.weblate.org/user/freeingi/)
+
 ### Finnish (WIP)
 
 [justina colmena](https://github.com/justinacolmena)

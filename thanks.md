@@ -40,11 +40,11 @@ Tas Turul
 
 [Diego](https://github.com/sguinetti)
 
-### Portuguese
+### Portuguese (WIP)
 
 [Vitor Henrique](https://github.com/vitorhcl)
 
-### Korean
+### Korean (WIP)
 
 [Nariri](https://hosted.weblate.org/user/freeingi/)
 
@@ -72,13 +72,17 @@ Petramiuw
 
 J. Lavoie
 
-### Italian
+### Italian (WIP)
 
 J. Lavoie
 
 ### Russian
 
 [AHOHNMYC](https://github.com/AHOHNMYC)
+
+### Polish (WIP)
+
+[Piotr](https://hosted.weblate.org/user/promant/)
 
 ## Reference
 

@@ -4,7 +4,7 @@ As a development team we want to be present on many channels (GitHub issues, Twi
 
 ## GitHub issues
 
-[GitHub issues](https://github.com/calcitem/Sanmill/issues) should be used for bugs and feature requests. How to submit good bugs and feature requests is described in [How to Contribute](https://github.com/Calcitem/Sanmill/blob/dev/CONTRIBUTING.md) and how we track issues is described in [[Issue Tracking]].
+[GitHub issues](https://github.com/calcitem/Sanmill/issues) should be used for bugs and feature requests. How to submit good bugs and feature requests is described in [How to Contribute](https://github.com/Calcitem/Sanmill/blob/master/CONTRIBUTING.md) and how we track issues is described in [[Issue Tracking]].
 
 Notice, we don't want to use GitHub Issues for general 'how-to' questions about Code. We will therefore redirect general 'how-to' questions to Stack Overflow.
 

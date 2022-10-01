@@ -44,8 +44,8 @@ Occasionally you will want to merge changes in the upstream repository (the offi
 
 ```shell
 cd Sanmill
-git checkout dev
-git pull https://github.com/Calcitem/Sanmill.git dev
+git checkout master
+git pull https://github.com/Calcitem/Sanmill.git master
 ```
 
 Manage any merge conflicts, commit them, and then push them to your fork.

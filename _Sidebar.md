@@ -22,7 +22,7 @@
 **Documentation**
 
 * [[Rules of Mill]]
-* [Programmer's Guide](https://github.com/calcitem/Sanmill/blob/dev/programr.md)
+* [Programmer's Guide](https://github.com/calcitem/Sanmill/blob/master/programr.md)
 * [[Development White Paper]]
 * [[Entwicklung White Paper]]
 * [[Fejlesztési-Fehér-Könyv]]

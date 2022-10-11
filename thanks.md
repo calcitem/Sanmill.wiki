@@ -18,6 +18,8 @@ Sina
 
 [G-XVI](https://github.com/G-XVI)
 
+[Jean-Luc Tibaux](https://hosted.weblate.org/user/eUgEntOptIc44)
+
 J. Lavoie
 
 ### Schweizerdeutsch (WIP)
@@ -65,6 +67,8 @@ J. Lavoie
 ### Indonesian (WIP)
 
 Petramiuw
+
+[Magnitudee](https://hosted.weblate.org/user/Magnitudee/)
 
 ### French
 

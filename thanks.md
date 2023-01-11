@@ -46,6 +46,8 @@ Tas Turul
 
 [Vitor Henrique](https://github.com/vitorhcl)
 
+[Silvério Santos](https://github.com/SantosSi)
+
 ### Korean (WIP)
 
 [Nariri](https://hosted.weblate.org/user/freeingi/)

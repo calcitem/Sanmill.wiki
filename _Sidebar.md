@@ -26,6 +26,7 @@
 * [[Development White Paper]]
 * [[Entwicklung White Paper]]
 * [[Fejlesztési-Fehér-Könyv]]
+* [[开发白皮书]]
 
 **Legal**
 

@@ -1,104 +1,37 @@
 # Thanks
 
-## Mill skill instructor
+## Mill Skill Instructor
 
-[Matt Littlewood](https://re-harmonized.blogspot.com)
+- [Matt Littlewood](https://re-harmonized.blogspot.com)
 
-## Translation
+## Translations
 
-### Persian
+| Language        | Contributor(s)                                                                                                                                                                                                 |
+|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Persian         | [iJahangard](https://github.com/iJahangard), Sina                                                                                                                                                              |
+| German          | [Christian Weiske](https://github.com/cweiske), [G-XVI](https://github.com/G-XVI), [Jean-Luc Tibaux](https://hosted.weblate.org/user/eUgEntOptIc44), J. Lavoie                                                |
+| Schweizerdeutsch (WIP) | [G-XVI](https://github.com/G-XVI), J. Lavoie                                                                                                                                                                   |
+| Hungarian       | Tas Turul, f3rr31                                                                                                                                                                                               |
+| Romanian        | Tas Turul                                                                                                                                                                                                      |
+| Spanish         | [Diego](https://github.com/sguinetti)                                                                                                                                                                          |
+| Portuguese (WIP)| [Vitor Henrique](https://github.com/vitorhcl), [Silvério Santos](https://github.com/SantosSi)                                                                                                                   |
+| Korean (WIP)    | [Nariri](https://hosted.weblate.org/user/freeingi/)                                                                                                                                                            |
+| Finnish (WIP)   | [justina colmena](https://github.com/justinacolmena), J. Lavoie                                                                                                                                                |
+| Arabic (WIP)    | [islam2hamy](https://github.com/islam2hamy)                                                                                                                                                                    |
+| Norsk (WIP)     | [Allan Nordhøy](https://github.com/comradekingu)                                                                                                                                                               |
+| Indonesian (WIP)| Petramiuw, [Magnitudee](https://hosted.weblate.org/user/Magnitudee/)                                                                                                                                            |
+| French          | [Nathan Bonnemains](https://github.com/NathanBnm), J. Lavoie                                                                                                                                                   |
+| Italian (WIP)   | J. Lavoie                                                                                                                                                                                                      |
+| Russian         | [AHOHNMYC](https://github.com/AHOHNMYC)                                                                                                                                                                        |
+| Polish (WIP)    | [Piotr](https://hosted.weblate.org/user/promant/)                                                                                                                                                              |
 
-[iJahangard](https://github.com/iJahangard)
-
-Sina
-
-### German
-
-[Christian Weiske](https://github.com/cweiske)
-
-[G-XVI](https://github.com/G-XVI)
-
-[Jean-Luc Tibaux](https://hosted.weblate.org/user/eUgEntOptIc44)
-
-J. Lavoie
-
-### Schweizerdeutsch (WIP)
-
-[G-XVI](https://github.com/G-XVI)
-
-J. Lavoie
-
-### Hungarian
-
-Tas Turul
-
-f3rr31
-
-### Romanian
-
-Tas Turul
-
-### Spanish
-
-[Diego](https://github.com/sguinetti)
-
-### Portuguese (WIP)
-
-[Vitor Henrique](https://github.com/vitorhcl)
-
-[Silvério Santos](https://github.com/SantosSi)
-
-### Korean (WIP)
-
-[Nariri](https://hosted.weblate.org/user/freeingi/)
-
-### Finnish (WIP)
-
-[justina colmena](https://github.com/justinacolmena)
-
-J. Lavoie
-
-### Arabic (WIP)
-
-[islam2hamy](https://github.com/islam2hamy)
-
-### Norsk (WIP)
-
-[Allan Nordhøy](https://github.com/comradekingu)
-
-### Indonesian (WIP)
-
-Petramiuw
-
-[Magnitudee](https://hosted.weblate.org/user/Magnitudee/)
-
-### French
-
-[Nathan Bonnemains](https://github.com/NathanBnm)
-
-J. Lavoie
-
-### Italian (WIP)
-
-J. Lavoie
-
-### Russian
-
-[AHOHNMYC](https://github.com/AHOHNMYC)
-
-### Polish (WIP)
-
-[Piotr](https://hosted.weblate.org/user/promant/)
-
-## Reference
+## References
 
 The following open-source code is referenced:
 
-[Stockfish](https://github.com/official-stockfish/Stockfish)
-
-[ChessRoad by He Zhaoyun](https://github.com/hezhaoyun/chessroad)
-
-[NineChess by liuweilhy](https://github.com/liuweilhy/NineChess)
+- [Stockfish](https://github.com/official-stockfish/Stockfish)
+- [ChessRoad by He Zhaoyun](https://github.com/hezhaoyun/chessroad)
+- [NineChess by liuweilhy](https://github.com/liuweilhy/NineChess)
 
 ## Third-party Notices
 

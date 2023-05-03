@@ -4,6 +4,12 @@
 
 - [Matt Littlewood](https://re-harmonized.blogspot.com)
 
+## UI theme designer
+
+| Theme | Contributor(s)                                                                                                                                                                                                 |
+|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Gold Jade| waiot                                                                                                                                                            |
+
 ## Translations
 
 | Language        | Contributor(s)                                                                                                                                                                                                 |

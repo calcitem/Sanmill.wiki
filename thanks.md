@@ -4,6 +4,10 @@
 
 - [Matt Littlewood](https://re-harmonized.blogspot.com)
 
+## Provider of Malom Perfect API
+
+[Gabor E. Gevay](https://github.com/ggevay), [Gabor Danner](https://github.com/ggevay)
+
 ## UI Theme Designer
 
 | Theme | Contributor(s)                                                                                                                                                                                                 |

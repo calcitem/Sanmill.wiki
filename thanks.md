@@ -40,6 +40,7 @@ We sincerely thank Gabor E. Gevay and Gabor Danner for their invaluable contribu
 | Italian (WIP)   | J. Lavoie                                                                                                                                                                                                      |
 | Russian         | [AHOHNMYC](https://github.com/AHOHNMYC)                                                                                                                                                                        |
 | Polish (WIP)    | [Piotr](https://hosted.weblate.org/user/promant/)                                                                                                                                                              |
+| Croatian        | [Milo Ivir](https://github.com/milotype)                                                                                                                                                              |
 
 ## References
 

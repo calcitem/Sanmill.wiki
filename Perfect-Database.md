@@ -2,14 +2,15 @@
 
 ## Introduction
 
-This Wiki aims to guide users on downloading and using the perfect database for the Windows version of Nine Men's Morris.
+This Wiki aims to guide users on downloading and using the [perfect database](http://compalg.inf.elte.hu/~ggevay/mills/index.php) for the Windows version of Nine Men's Morris.
 
 ## Downloading the Database
 
-1. **Database Download Link**: Click the following link to download the perfect Nine Men's Morris database.
-    - [Nine Men's Morris Perfect Database](http://compalg.inf.elte.hu/~ggevay/mills/index.php)
+Database Download Link: Click the link below to download the torrent file for the perfect database.
 
-2. **Download the File**: You will obtain database files once the download is complete.
+- [Standard Ultra-strong Database](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 GB compressed, 78 GB uncompressed)
+
+Download the File: Use the downloaded torrent file to complete the database download and obtain the database files.
 
 ## Configuration Steps
 

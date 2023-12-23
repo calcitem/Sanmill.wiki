@@ -1,38 +1,70 @@
-# How to Download and Use the Perfect Database: Windows Edition for Nine Men's Morris
+# How to Download and Use the Perfect Database: Android, Windows, and Linux Edition for Nine Men's Morris
 
 ## Introduction
 
-This Wiki aims to guide users on downloading and using the [perfect database](http://compalg.inf.elte.hu/~ggevay/mills/index.php) for the Windows version of Nine Men's Morris.
+This Wiki is designed to assist users in downloading and utilizing the [perfect database](http://compalg.inf.elte.hu/~ggevay/mills/index.php) for Nine Men's Morris, covering Windows, Android, and Linux versions.
 
 ## Downloading the Database
 
-Database Download Link: Click the link below to download the torrent file for the perfect database.
+Database Download Link: Click the link below for the torrent file to download the perfect database.
 
 - [Standard Ultra-strong Database](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 GB compressed, 78 GB uncompressed)
 
-Download the File: Use the downloaded torrent file to complete the database download and obtain the database files.
+Download the File: Use the downloaded torrent file to complete the download and access the database files.
 
 ## Configuration Steps
 
-1. **Locate Mill.exe**: Navigate to the folder where you installed the Nine Men's Morris game and find the `Mill.exe` application.
+### For Android
 
-2. **Move the Database File**: Place the downloaded files in the same directory as `Mill.exe`.
+- **Transfer to Device**: Copy the downloaded files to the `Android\data\com.calcitem.sanmill\files\strong\` directory on your Android device's storage. If there is no `strong` directory, create one.
+
+### For Windows
+
+- **Locate Mill.exe**: Find the `Mill.exe` application in the folder where you installed the Mill game.
+- **Move the Database File**: Place the downloaded files in the same directory as `Mill.exe`.
+
+### For Linux
+
+- **Locate Mill**: Find the `Mill` application in the folder where you installed the Mill game.
+- **Move the Database File**: Place the downloaded files in the same directory as `Mill`.
+
+## Partial File Usage for Limited Storage
+
+If you have limited disk or storage space, you can opt to copy only a part of the `.sec2` files to the directory. The game will use data from the `.sec2` files if they are found. If the `.sec2` files are not present, the game will revert to using traditional AI.
 
 ## Using the Perfect Database
 
-Once you've completed the above steps, the Nine Men's Morris game will automatically load the perfect database. You can now enjoy a higher level and more accurate gameplay experience.
+Once you've completed the above steps, the Mill game will automatically load the perfect database, enhancing your gameplay experience with higher precision.
+
+## Gameplay Settings
+
+When the game successfully loads data from the Perfect Database, the following settings in Settings become inactive:
+```
+General Setting
+    Difficulty level
+    AI thinking time
+    Algorithm
+    Draw on the human experience
+    Consider mobility of pieces
+    Passive
+    Move randomly
+
+Appearance
+    Show positional advantage indicator
+```
+If the game fails to load the data, these configurations will be active and applicable.
 
 ## Notes
 
-- Ensure the database files is in the same directory as `Mill.exe`.
-- If the game fails to load the database, please check your file path and network connection.
+- Ensure the database files are in the correct directory.
+- If the game does not load the database, please verify your file path and network connection.
 
 ## Developer Acknowledgment
 
-The perfect database is developed by third parties, specifically Gábor Gévay and Gábor Danner.
+The perfect database was developed by third parties, specifically Gábor Gévay and Gábor Danner.
 
 ## Conclusion
 
-Following these simple steps, you can utilize the perfect database in the Windows version of Nine Men's Morris, significantly enhancing your gameplay experience.
+By following these instructions, you can effectively utilize the perfect database in Windows, Android, and Linux versions of Nine Men's Morris, significantly enhancing your gameplay experience.
 
-If you have any questions or need further assistance, please contact us.
+For any questions or further assistance, please feel free to contact us.

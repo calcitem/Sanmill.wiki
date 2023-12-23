@@ -16,7 +16,9 @@ Download the File: Use the downloaded torrent file to complete the download and 
 
 ### For Android
 
-- **Transfer to Device**: Copy the downloaded files to the `Android\data\com.calcitem.sanmill\files\strong\` directory on your Android device's storage. If there is no `strong` directory, create one.
+- **Transfer to Device**: Copy the downloaded files to the `Android\data\com.calcitem.sanmill\files\strong` directory on your Android device's storage. Create a `strong` directory if it does not exist. 
+
+**Warning:** The `Android\data\com.calcitem.sanmill` directory will be deleted if you uninstall the app. Consider backing up the `strong` directory before uninstalling. However, this directory will not be deleted if you are only upgrading the app version.
 
 ### For Windows
 

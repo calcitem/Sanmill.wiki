@@ -1,5 +1,13 @@
 # How to Download and Use the Perfect Database: Android, Windows, and Linux Edition for Nine Men's Morris
 
+[![German](https://img.shields.io/badge/Deutsch-red.svg)](de.md)
+[![Hungarian](https://img.shields.io/badge/Magyar-red.svg)](hu.md)
+[![Spanish](https://img.shields.io/badge/Español-red.svg)](es.md)
+[![Portuguese](https://img.shields.io/badge/Português-red.svg)](pt.md)
+[![Russian](https://img.shields.io/badge/Русский-red.svg)](ru.md)
+[![Chinese](https://img.shields.io/badge/简体中文-red.svg)](zh_CN.md)
+[![Chinese](https://img.shields.io/badge/繁體中文-red.svg)](zh_TW.md)
+
 ## Introduction
 
 This Wiki is designed to assist users in downloading and utilizing the [perfect database](http://compalg.inf.elte.hu/~ggevay/mills/index.php) for Nine Men's Morris, covering Windows, Android, and Linux versions.

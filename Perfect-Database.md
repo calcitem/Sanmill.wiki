@@ -38,6 +38,8 @@ If you have limited disk or storage space, you can opt to copy only a part of th
 
 Once you've completed the above steps, the Mill game will automatically load the perfect database, enhancing your gameplay experience with higher precision.
 
+If you turn on the `Appearance -> Show positional advantage indicator` option, then when the AI uses a move from the database, the indicator will display in green. Otherwise, it will show a comparison of the positional advantage between both sides. This method allows you to determine whether the AI is using a perfect move from the database.
+
 ## Gameplay Settings
 
 When the game successfully loads data from the Perfect Database, the following settings in Settings become inactive:

@@ -1,4 +1,4 @@
-# How to Download and Use the Perfect Database: Android, Windows, and Linux Edition for Nine Men's Morris
+# How to Download and Use the Perfect Database
 
 [![English](https://img.shields.io/badge/English-red.svg)](Perfect-Database)
 [![German](https://img.shields.io/badge/Deutsch-red.svg)](Perfect-Database/de.md)
@@ -11,13 +11,14 @@
 
 ## Introduction
 
-This Wiki is designed to assist users in downloading and utilizing the [perfect database](http://compalg.inf.elte.hu/~ggevay/mills/index.php) for Nine Men's Morris, covering Windows, Android, and Linux versions.
+This Wiki is tailored to guide users through the process of downloading and employing the [perfect database](http://compalg.inf.elte.hu/~ggevay/mills/index.php) for Nine Men's Morris and Twelve Men's Morris, with support extended to Android, Windows, and Linux versions. It should be noted that the database is optimized for the standard rules of the game; applying it to non-standard rule sets may result in diminished playing strength.
 
 ## Downloading the Database
 
 Database Download Link: Click the link below for the torrent file to download the perfect database.
 
 - [Standard Ultra-strong Database](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 GB compressed, 78 GB uncompressed)
+- [Morabaraba (FBD) Ultra-strong Database](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (41 GB compressed, 324 GB uncompressed) (FBD means that a Full Board results in a Draw)
 
 Download the File: Use the downloaded torrent file to complete the download and access the database files.
 
@@ -47,7 +48,7 @@ If you have limited disk or storage space, you can opt to copy only a part of th
 
 Once you've completed the above steps, the Mill game will automatically load the perfect database, enhancing your gameplay experience with higher precision.
 
-If you turn on the `Appearance -> Show positional advantage indicator` option, then when the AI uses a move from the database, the indicator will display in green. Otherwise, it will show a comparison of the positional advantage between both sides. This method allows you to determine whether the AI is using a perfect move from the database.
+When the AI selects a move from the database, the advantage indicator will be displayed in a semi-transparent manner.
 
 ## Gameplay Settings
 
@@ -60,26 +61,20 @@ General Setting
     Draw on the human experience
     Consider mobility of pieces
     Passive
-    Move randomly
-
-Appearance
-    Show positional advantage indicator
 ```
 If the game fails to load the data, these configurations will be active and applicable.
-
-> We are fully aware of the importance of the "Move randomly" feature and are currently exploring an implementation strategy for "Move randomly" based on the Perfect Database.
 
 ## Notes
 
 - Ensure the database files are in the correct directory.
-- If the game does not load the database, please verify your file path and network connection.
+- If the game does not load the database, please verify your file path.
 
 ## Developer Acknowledgment
 
-The perfect database was developed by third parties, specifically Gábor Gévay and Gábor Danner.
+The perfect database was developed by third parties, specifically [Gábor Gévay](https://github.com/ggevay) and [Gábor Danner](http://www.inf.u-szeged.hu/~danner/).
 
 ## Conclusion
 
-By following these instructions, you can effectively utilize the perfect database in Windows, Android, and Linux versions of Nine Men's Morris, significantly enhancing your gameplay experience.
+By following these instructions, you can effectively utilize the perfect database, significantly enhancing your gameplay experience.
 
 For any questions or further assistance, please feel free to contact us.

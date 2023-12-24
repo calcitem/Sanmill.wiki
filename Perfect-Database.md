@@ -1,5 +1,6 @@
 # How to Download and Use the Perfect Database: Android, Windows, and Linux Edition for Nine Men's Morris
 
+[![English](https://img.shields.io/badge/English-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database)
 [![German](https://img.shields.io/badge/Deutsch-red.svg)](de.md)
 [![Hungarian](https://img.shields.io/badge/Magyar-red.svg)](hu.md)
 [![Spanish](https://img.shields.io/badge/Español-red.svg)](es.md)

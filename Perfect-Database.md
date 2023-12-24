@@ -32,7 +32,7 @@ Download the File: Use the downloaded torrent file to complete the download and 
 
 ### For Windows
 
-**File Transfer**: First, ensure that the `.secval`, `.statistics`, and `.sec2` files are downloaded to your computer. Then, place these files in the `strong` folder located in the "Documents" directory. If the `strong` folder does not exist, create one, ensuring the name is exactly `strong` (**NOT** `Strong`), and make sure there are no subdirectories within the `strong` folder.
+**File Transfer**: Copy the downloaded `.secval`, `.statistics` and `.sec2` files to the `strong` folder located in the "Documents" directory. If the `strong` folder does not exist, create one, ensuring the name is exactly `strong` (**NOT** `Strong`), and make sure there are no subdirectories within the `strong` folder.
 
 **Handling Insufficient Space with Symbolic Links**: If the disk space where your "Documents" folder resides is insufficient, you can create the actual `strong` folder on another disk and create a symbolic link to it in the "Documents" directory.
 

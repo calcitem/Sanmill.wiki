@@ -2,12 +2,12 @@
 
 [![English](https://img.shields.io/badge/English-red.svg)](Perfect-Database)
 [![German](https://img.shields.io/badge/Deutsch-red.svg)](Perfect-Database/de.md)
-[![Hungarian](https://img.shields.io/badge/Magyar-red.svg)](hu.md)
-[![Spanish](https://img.shields.io/badge/Español-red.svg)](es.md)
-[![Portuguese](https://img.shields.io/badge/Português-red.svg)](pt.md)
-[![Russian](https://img.shields.io/badge/Русский-red.svg)](ru.md)
-[![Chinese](https://img.shields.io/badge/简体中文-red.svg)](zh_CN.md)
-[![Chinese](https://img.shields.io/badge/繁體中文-red.svg)](zh_TW.md)
+[![Hungarian](https://img.shields.io/badge/Magyar-red.svg)](Perfect-Database/hu.md)
+[![Spanish](https://img.shields.io/badge/Español-red.svg)](Perfect-Database/es.md)
+[![Portuguese](https://img.shields.io/badge/Português-red.svg)](Perfect-Database/pt.md)
+[![Russian](https://img.shields.io/badge/Русский-red.svg)](Perfect-Database/ru.md)
+[![Chinese](https://img.shields.io/badge/简体中文-red.svg)](Perfect-Database/zh_CN.md)
+[![Chinese](https://img.shields.io/badge/繁體中文-red.svg)](Perfect-Database/zh_TW.md)
 
 ## Introduction
 

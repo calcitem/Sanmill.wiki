@@ -32,8 +32,21 @@ Download the File: Use the downloaded torrent file to complete the download and 
 
 ### For Windows
 
-- **Locate Mill.exe**: Find the `Mill.exe` application in the folder where you installed the Mill game.
-- **Move the Database File**: Place the downloaded files in the same directory as `Mill.exe`.
+**File Transfer**: First, ensure that the `.secval`, `.statistics`, and `.sec2` files are downloaded to your computer. Then, place these files in the `strong` folder located in the "Documents" directory. If the `strong` folder does not exist, create one, ensuring the name is exactly `strong` (**NOT** `Strong`), and make sure there are no subdirectories within the `strong` folder.
+
+**Handling Insufficient Space with Symbolic Links**: If the disk space where your "Documents" folder resides is insufficient, you can create the actual `strong` folder on another disk and create a symbolic link to it in the "Documents" directory.
+
+For example:
+1. Create a folder on another drive (such as `E:` drive), with the path `E:\Std_DD_89adjusted`.
+2. Place the `.secval`, `.statistics`, and `.sec2` files in `E:\Std_DD_89adjusted`.
+3. Open Command Prompt (as an administrator).
+4. Assuming the actual path of your "Documents" is `D:\users\user\Documents`, execute the following command:
+
+   ```cmd
+   mklink /D "D:\users\user\Documents\strong" "E:\Std_DD_89adjusted"
+   ```
+
+   This command creates a symbolic link named `strong` in `D:\users\user\Documents`, pointing to the `strong` folder on the `E:` drive at `E:\Std_DD_89adjusted`.
 
 ### For Linux
 

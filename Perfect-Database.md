@@ -26,7 +26,7 @@ Download the File: Use the downloaded torrent file to complete the download and 
 
 ### For Android
 
-- **Transfer to Device**: Copy the downloaded files to the `Android\data\com.calcitem.sanmill\files\strong` directory on your Android device's storage. Create a `strong` (**NOT** `Strong`) directory if it does not exist. 
+"**Transfer to Device**: Copy the downloaded `.secval`, `.statistics` and `.sec2` files to the `Android\data\com.calcitem.sanmill\files\strong` directory on your Android device's storage. Ensure that the copied files are placed directly within the `strong` directory, which should be named exactly as `strong` (**NOT** `Strong`) if it does not already exist. Additionally, ensure that there are no subdirectories within the `strong` directory itself.
 
 **Warning:** The `Android\data\com.calcitem.sanmill` directory will be deleted if you uninstall the app. Consider backing up the `strong` directory before uninstalling. However, this directory will not be deleted if you are only upgrading the app version.
 

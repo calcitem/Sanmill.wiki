@@ -58,6 +58,8 @@ Appearance
 ```
 If the game fails to load the data, these configurations will be active and applicable.
 
+> We are fully aware of the importance of the "Move randomly" feature and are currently exploring an implementation strategy for "Move randomly" based on the Perfect Database.
+
 ## Notes
 
 - Ensure the database files are in the correct directory.

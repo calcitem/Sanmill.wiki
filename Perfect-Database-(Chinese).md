@@ -1,14 +1,5 @@
 # 如何下载并使用完美数据库
 
-[![英语](https://img.shields.io/badge/English-red.svg)](Perfect-Database)
-[![德语](https://img.shields.io/badge/Deutsch-red.svg)](Perfect-Database/de.md)
-[![匈牙利语](https://img.shields.io/badge/Magyar-red.svg)](Perfect-Database/hu.md)
-[![西班牙语](https://img.shields.io/badge/Español-red.svg)](Perfect-Database/es.md)
-[![葡萄牙语](https://img.shields.io/badge/Português-red.svg)](Perfect-Database/pt.md)
-[![俄语](https://img.shields.io/badge/Русский-red.svg)](Perfect-Database/ru.md)
-[![中文（简体）](https://img.shields.io/badge/简体中文-red.svg)](Perfect-Database/zh_CN.md)
-[![中文（繁体）](https://img.shields.io/badge/繁體中文-red.svg)](Perfect-Database/zh_TW.md)
-
 ## 引言
 
 这个Wiki旨在指导用户下载并使用完美数据库，以支持标准九子棋和十二子棋游戏，兼容Android、iOS、Windows和Linux版本。需要注意的是，该数据库针对标准游戏规则进行了优化；应用于非标准规则集可能会导致游戏实力下降。

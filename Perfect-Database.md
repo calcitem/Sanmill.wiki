@@ -76,6 +76,7 @@ General Setting
     Passive
 ```
 If the game fails to load the data, these configurations will be active and applicable.
+[strong.zip](https://github.com/calcitem/Sanmill/files/13765262/strong.zip)
 
 ## Notes
 

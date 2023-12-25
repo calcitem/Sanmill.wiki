@@ -11,7 +11,7 @@
 
 ## Introduction
 
-This Wiki is tailored to guide users through the process of downloading and employing the [perfect database](http://compalg.inf.elte.hu/~ggevay/mills/index.php) for Nine Men's Morris and Twelve Men's Morris, with support extended to Android, Windows, and Linux versions. It should be noted that the database is optimized for the standard rules of the game; applying it to non-standard rule sets may result in diminished playing strength.
+This Wiki is tailored to guide users through the process of downloading and employing the [perfect database](http://compalg.inf.elte.hu/~ggevay/mills/index.php) for Nine Men's Morris and Twelve Men's Morris, with support extended to Android, iOS, Windows, and Linux versions. It should be noted that the database is optimized for the standard rules of the game; applying it to non-standard rule sets may result in diminished playing strength.
 
 ## Downloading the Database
 
@@ -29,6 +29,27 @@ Download the File: Use the downloaded torrent file to complete the download and 
 **Transfer to Device**: Copy the downloaded `.secval`, `.statistics` and `.sec2` files to the `Android\data\com.calcitem.sanmill\files\strong` directory on your Android device's storage. Ensure that the copied files are placed directly within the `strong` directory, which should be named exactly as `strong` (**NOT** `Strong`) if it does not already exist. Additionally, ensure that there are no subdirectories within the `strong` directory itself.
 
 **Warning:** The `Android\data\com.calcitem.sanmill` directory will be deleted if you uninstall the app. Consider backing up the `strong` directory before uninstalling. However, this directory will not be deleted if you are only upgrading the app version.
+
+### For iOS
+
+**Transfer to Device**: Follow these steps to transfer the `.secval`, `.statistics`, and `.sec2` files to your iOS device:
+
+1. **Unzip and Rename**: After downloading, unzip the files. Rename the containing directory to `strong`. Ensure that the name is exactly `strong` (case-sensitive, **NOT** `Strong`).
+
+2. **Move to iOS Device**:
+   - Open Finder on your Mac.
+   - Connect your iPhone or iPad to your Mac.
+   - Your device should appear in the Finder sidebar under “Locations.”
+   - Click on your device to open it.
+   - From the top menu in the Finder window, select `Files`.
+   - Scroll down to find the `Mill` app in the list.
+   - Drag and drop the `strong` directory into the `Mill` folder.
+
+3. **Verify Directory Level**: Ensure that the `strong` directory is placed directly under the `Mill` folder. It should be at the same directory level as the `Sanmill` folder, if such a folder exists.
+
+**Note**: Unlike Android, iOS does not delete app data when an app is uninstalled. However, it’s still a good practice to back up your `strong` directory regularly, especially before updating the app, to prevent any accidental data loss.
+
+**Reminder**: Ensure that your device is unlocked and that you have given your Mac permission to access your device if prompted. If you don't see your device in Finder, disconnect and reconnect it, and make sure you trust the computer on your iOS device.
 
 ### For Windows
 
@@ -50,8 +71,45 @@ For example:
 
 ### For Linux
 
-- **Locate Mill**: Find the `Mill` application in the folder where you installed the Mill game.
-- **Move the Database File**: Place the downloaded files in the same directory as `Mill`.
+**File Transfer**: To transfer the `.secval`, `.statistics`, and `.sec2` files on a Linux system, follow these steps:
+
+1. **Locate or Create the `strong` Folder**: The `strong` folder should be located in your user's home directory, typically under `~/Documents`. If this folder does not exist, create it using the following command in the terminal:
+   
+   ```bash
+   mkdir -p ~/Documents/strong
+   ```
+
+   Ensure that the folder name is exactly `strong` (**NOT** `Strong`). The case is important in Linux file systems.
+
+2. **Copy Files**: Copy the downloaded files to the `strong` folder. You can do this using the command line or a file manager. For command line, use:
+
+   ```bash
+   cp Std_DD_89adjusted/*.secval Std_DD_89adjusted/*.statistics Std_DD_89adjusted/*.sec2 ~/Documents/strong/
+   ```
+
+   Replace `Std_DD_89adjusted` with the actual path where your files are located.
+
+3. **No Subdirectories**: Make sure there are no subdirectories within the `strong` folder. All files should be directly within this folder.
+
+**Handling Insufficient Space with Symbolic Links**: If you are dealing with limited space in your home directory, you can create a symbolic link to the `strong` folder located in another partition or drive. Here’s how:
+
+1. Create a folder in another location (e.g., in another mounted drive or partition). For example:
+   
+   ```bash
+   mkdir /mnt/other_partition/Std_DD_89adjusted
+   ```
+
+2. Move or copy your `.secval`, `.statistics`, and `.sec2` files to this new location.
+
+3. Create a symbolic link in your `~/Documents` directory pointing to this new `strong` folder:
+
+   ```bash
+   ln -s /mnt/other_partition/Std_DD_89adjusted ~/Documents/strong
+   ```
+
+   This command links the `strong` folder in `/mnt/other_partition/Std_DD_89adjusted` to a symbolic link in your `~/Documents` directory. The system will treat the symbolic link as if it were the actual folder.
+
+**Note**: Ensure that you have the necessary permissions to create folders and symbolic links in the locations you choose. If required, use `sudo` for administrative privileges. Also, remember to replace the example paths with actual paths relevant to your system.
 
 ## Partial File Usage for Limited Storage
 

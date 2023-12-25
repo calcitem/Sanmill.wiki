@@ -47,8 +47,6 @@ Download the File: Use the downloaded torrent file to complete the download and 
 
 3. **Verify Directory Level**: Ensure that the `strong` directory is placed directly under the `Mill` folder. It should be at the same directory level as the `Sanmill` folder, if such a folder exists.
 
-**Note**: Unlike Android, iOS does not delete app data when an app is uninstalled. However, it’s still a good practice to back up your `strong` directory regularly, especially before updating the app, to prevent any accidental data loss.
-
 **Reminder**: Ensure that your device is unlocked and that you have given your Mac permission to access your device if prompted. If you don't see your device in Finder, disconnect and reconnect it, and make sure you trust the computer on your iOS device.
 
 ### For Windows

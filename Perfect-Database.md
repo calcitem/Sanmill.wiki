@@ -17,7 +17,7 @@ This Wiki is tailored to guide users through the process of downloading and empl
 
 Database Download Link: Click the link below for the torrent file to download the perfect database.
 
-- [Standard Ultra-strong Database](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 GB compressed, 78 GB uncompressed)
+- [Standard Ultra-strong Database](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 GB compressed, 78 GB uncompressed) - This full database file is quite large. For an initial experience, you may start with this smaller version: [strong.zip](https://github.com/calcitem/Sanmill/files/13765262/strong.zip) (a tiny version).
 - [Morabaraba (FBD) Ultra-strong Database](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (41 GB compressed, 324 GB uncompressed) (FBD means that a Full Board results in a Draw)
 
 Download the File: Use the downloaded torrent file to complete the download and access the database files.
@@ -76,7 +76,6 @@ General Setting
     Passive
 ```
 If the game fails to load the data, these configurations will be active and applicable.
-[strong.zip](https://github.com/calcitem/Sanmill/files/13765262/strong.zip)
 
 ## Notes
 

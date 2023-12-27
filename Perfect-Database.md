@@ -1,7 +1,7 @@
 # How to Download and Use the Perfect Database
 
 [![English](https://img.shields.io/badge/English-red.svg)](Perfect-Database)
-[![German](https://img.shields.io/badge/Deutsch-red.svg)](Perfect-Database/de.md)
+[![German](https://img.shields.io/badge/Deutsch-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(German))
 [![Hungarian](https://img.shields.io/badge/Magyar-red.svg)](Perfect-Database/hu.md)
 [![Spanish](https://img.shields.io/badge/Español-red.svg)](Perfect-Database/es.md)
 [![Portuguese](https://img.shields.io/badge/Português-red.svg)](Perfect-Database/pt.md)

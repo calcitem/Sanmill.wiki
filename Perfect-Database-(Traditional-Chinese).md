@@ -8,7 +8,7 @@
 
 資料庫下載連結：點擊下面的連結下載完美資料庫的種子文件。
 
-- [標準超強資料庫](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent)（壓縮後 12 GB，解壓後 78 GB）- 這個完整的資料庫文件非常大。作為初次體驗，你可以從這個較小版本開始：[strong.zip](https://github.com/calcitem/Sanmill/files/13765262/strong.zip)（一個很小的版本）。
+- [標準超強資料庫](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent)（壓縮後 12 GB，解壓後 78 GB）- 這個完整的資料庫文件非常大。作為初次體驗，您可以從這個較小版本開始：[strong.zip](https://github.com/calcitem/Sanmill/files/13765262/strong.zip)（一個很小的版本）。
 - [Morabaraba (FBD) 超強資料庫](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent)（壓縮後 41 GB，解壓後 324 GB）（FBD 意味著全棋盤導致平局）
 
 下載文件：使用下載的種子文件完成下載並訪問資料庫文件。

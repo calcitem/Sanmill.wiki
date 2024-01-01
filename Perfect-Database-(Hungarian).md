@@ -1,7 +1,3 @@
-Sure, here is the Hungarian translation of the provided text:
-
----
-
 # Hogyan Tölthető le és Használható a Tökéletes Adatbázis
 
 [![Angol](https://img.shields.io/badge/English-blue.svg)](Perfect-Database)

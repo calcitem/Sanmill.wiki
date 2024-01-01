@@ -3,6 +3,7 @@
 [![English](https://img.shields.io/badge/English-blue.svg)](Perfect-Database)
 [![German](https://img.shields.io/badge/Deutsch-deepgreen.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(German))
 [![Hungarian](https://img.shields.io/badge/Magyar-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Hungarian))
+[![French](https://img.shields.io/badge/Français-blue.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(French))
 [![Spanish](https://img.shields.io/badge/Español-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Spanish))
 [![Portuguese](https://img.shields.io/badge/Português-deepgreen.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Portuguese))
 [![Russian](https://img.shields.io/badge/Русский-blue.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Russian))

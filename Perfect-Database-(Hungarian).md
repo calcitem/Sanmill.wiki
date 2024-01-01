@@ -1,14 +1,5 @@
 # Hogyan Tölthető le és Használható a Tökéletes Adatbázis
 
-[![Angol](https://img.shields.io/badge/English-blue.svg)](Perfect-Database)
-[![Német](https://img.shields.io/badge/Deutsch-deepgreen.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(German))
-[![Magyar](https://img.shields.io/badge/Magyar-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Hungarian))
-[![Spanyol](https://img.shields.io/badge/Español-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Spanish))
-[![Portugál](https://img.shields.io/badge/Português-deepgreen.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Portuguese))
-[![Orosz](https://img.shields.io/badge/Русский-blue.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Russian))
-[![Kínai](https://img.shields.io/badge/简体中文-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Chinese))
-[![Kínai](https://img.shields.io/badge/繁體中文-blue.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Traditional-Chinese))
-
 ## Bevezetés
 
 Ez a Wiki arra hivatott, hogy útmutatót nyújtson a felhasználóknak a [tökéletes adatbázis](http://compalg.inf.elte.hu/~ggevay/mills/index.php) letöltéséhez és használatához a Kilenc Malom és a Tizenkét Malom játékhoz, támogatást nyújtva az Android, iOS, Windows és Linux verziókhoz. Meg kell jegyezni, hogy az adatbázis az alapvető szabályokhoz van optimalizálva; a nem szabványos szabálykészletek alkalmazása csökkentheti a játékerőt.

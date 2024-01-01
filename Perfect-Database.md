@@ -1,13 +1,13 @@
 # How to Download and Use the Perfect Database
 
-[![English](https://img.shields.io/badge/English-red.svg)](Perfect-Database)
-[![German](https://img.shields.io/badge/Deutsch-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(German))
-[![Hungarian](https://img.shields.io/badge/Magyar-red.svg)](Perfect-Database/hu.md)
-[![Spanish](https://img.shields.io/badge/Español-red.svg)](Perfect-Database/es.md)
-[![Portuguese](https://img.shields.io/badge/Português-red.svg)](Perfect-Database/pt.md)
-[![Russian](https://img.shields.io/badge/Русский-red.svg)](Perfect-Database/ru.md)
+[![English](https://img.shields.io/badge/English-blue.svg)](Perfect-Database)
+[![German](https://img.shields.io/badge/Deutsch-deepgreen.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(German))
+[![Hungarian](https://img.shields.io/badge/Magyar-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Hungarian))
+[![Spanish](https://img.shields.io/badge/Español-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Spanish))
+[![Portuguese](https://img.shields.io/badge/Português-deepgreen.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Portuguese))
+[![Russian](https://img.shields.io/badge/Русский-blue.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Russian))
 [![Chinese](https://img.shields.io/badge/简体中文-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Chinese))
-[![Chinese](https://img.shields.io/badge/繁體中文-red.svg)](Perfect-Database/zh_TW.md)
+[![Chinese](https://img.shields.io/badge/繁體中文-blue.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Traditional-Chinese))
 
 ## Introduction
 

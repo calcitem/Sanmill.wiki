@@ -12,7 +12,7 @@
 
 [Gabor E. Gevay](https://github.com/ggevay), [Gabor Danner](https://github.com/ggevay)
 
-We would like to express our sincere gratitude to Gabor E. Gevay and Gabor Danner for providing the MalomAPI, a VB.Net dll file. This resource has significantly facilitated our access to the perfect databases, and their support has been instrumental to our project.
+We would like to express our sincere gratitude to Gabor E. Gevay and Gabor Danner for providing the MalomAPI. This resource has significantly facilitated our access to the perfect databases, and their support has been instrumental to our project.
 
 We appreciate the efforts of these experts in developing this API and for their continued support throughout our work. Their dedication to their craft is truly inspiring, and we are fortunate to have had the opportunity to collaborate and learn from their expertise.
 

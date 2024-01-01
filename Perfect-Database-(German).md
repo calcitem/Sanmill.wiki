@@ -108,23 +108,11 @@ Wenn Sie über begrenzten Festplatten- oder Speicherplatz verfügen, können Sie
 
 ## Nutzung der Perfekten Datenbank
 
-Nachdem Sie die obigen Schritte abgeschlossen haben, wird das Mühlespiel automatisch die perfekte Datenbank laden, was Ihr Spielerlebnis durch höhere Präzision verbessert.
+Sobald Sie die oben genannten Schritte abgeschlossen haben, lädt das Mühle-Spiel automatisch die Perfekte Datenbank, was Ihr Spielerlebnis durch höhere Präzision verbessert.
 
-Wenn die KI einen Zug aus der Datenbank auswählt, wird der Vorteilsindikator in einer halbtransparenten Weise angezeigt.
+Wenn die Option `Allgemeine Einstellungen -> Spielstil der KI -> Algorithmus` **nicht** auf `Zufällig` eingestellt ist, verwendet das Programm zuerst den angegebenen Algorithmus, um einen Zug zu berechnen. Diese Berechnung dauert oft je nach den Einstellungen `Schwierigkeitsgrad` und `Denkzeit der KI` einige Zeit. Sobald das Ergebnis vorliegt, wird es mit der Perfekten Datenbank abgeglichen. Wenn es ein Zug ist, der von der Perfekten Datenbank als perfekt angesehen wird, dann wird dieser Zug ausgeführt, und ein `+` Zeichen wird in der unteren rechten Ecke des Roboter-Icons hinzugefügt. Wenn die Perfekte Datenbank ihn nicht als perfekten Zug ansieht, wird stattdessen der perfekte Zug, und nicht der von der KI berechnete Zug, ausgeführt. In diesem Fall wird das Roboter-Icon durch ein Eimer-Icon ersetzt. Wenn aufgrund fehlender Dateien die Perfekte Datenbank nicht verwendet werden kann, um zu überprüfen, ob der Zug perfekt ist, wird das ursprüngliche Roboter-Icon ohne Änderung angezeigt.
 
-## Spieleinstellungen
-
-Wenn das Spiel erfolgreich Daten aus der Perfekten Datenbank lädt, werden die folgenden Einstellungen in den Einstellungen inaktiv:
-```
-Allgemeine Einstellung
-    Schwierigkeitsgrad
-    KI-Denkzeit
-    Algorithmus
-    Auf menschliche Erfahrung zurückgreifen
-    Beweglichkeit der Teile berücksichtigen
-    Passiv
-```
-Wenn das Spiel die Daten nicht laden kann, werden diese Konfigurationen aktiv und anwendbar sein.
+Wenn die Algorithmus-Option auf `Zufällig` eingestellt ist, verwendet das Programm nicht den traditionellen Algorithmus zur Berechnung, sondern konsultiert direkt die Perfekte Datenbank. Wenn die Option `Allgemeine Einstellungen -> Spielstil der KI -> Passiv` nicht aktiviert ist, wird das Programm versuchen, sicherzustellen, dass es am Ende des Spiels im Vergleich zu den Figuren des Gegners möglichst viele eigene Figuren hat, während es eine Niederlage vermeidet. Wenn die Option `Passiv` aktiviert ist, wird das Programm, während es eine Niederlage vermeidet, nicht aktiv versuchen, die Anzahl seiner Figuren im Verhältnis zu den Figuren des Gegners zu maximieren.
 
 ## Hinweise
 

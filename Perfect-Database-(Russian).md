@@ -1,14 +1,5 @@
 # Как скачать и использовать идеальную базу данных
 
-[![Английский](https://img.shields.io/badge/English-blue.svg)](Perfect-Database)
-[![Немецкий](https://img.shields.io/badge/Deutsch-deepgreen.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Немецкий))
-[![Венгерский](https://img.shields.io/badge/Magyar-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Венгерский))
-[![Испанский](https://img.shields.io/badge/Español-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(испанский))
-[![Португальский](https://img.shields.io/badge/Português-deepgreen.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(португальский))
-[![Русский](https://img.shields.io/badge/Русский-blue.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Русский))
-[![Китайский](https://img.shields.io/badge/简体中文-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(китайский))
-[![Китайский](https://img.shields.io/badge/繁體中文-blue.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Traditional-Chinese) )
-
 ## Введение
 
 Эта Wiki предназначена для того, чтобы помочь пользователям в процессе загрузки и использования [идеальной базы данных](http://compalg.inf.elte.hu/~ggevay/mills/index.php) для Nine Men's Morris и Twelve Men's Morris, с поддержкой, распространенной на версии Android, iOS, Windows и Linux. Следует отметить, что база данных оптимизирована под стандартные правила игры; применение его к нестандартным наборам правил может привести к снижению игровой силы.

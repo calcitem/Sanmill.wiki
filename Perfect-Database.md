@@ -117,21 +117,9 @@ If you have limited disk or storage space, you can opt to copy only a part of th
 
 Once you've completed the above steps, the Mill game will automatically load the perfect database, enhancing your gameplay experience with higher precision.
 
-When the AI selects a move from the database, the advantage indicator will be displayed in a semi-transparent manner.
+When the option `General Settings -> AI's playstyle -> Algorithm` is **not** set to `Random`, the program will first use the specified Algorithm to calculate a move. This calculation often takes some time, depending on the `Difficulty level` and `AI thinking time` settings. Once the result is obtained, it is checked against the Perfect Database. If it is a move considered perfect by the Perfect Database, then that move is executed, and a `+` sign is added to the lower right corner of the robot icon. If the Perfect Database does not consider it a perfect move, then the perfect move, rather than the AI-calculated move, is executed. In this case, a bucket icon replaces the robot icon. If, due to missing files, the Perfect Database cannot be used to verify whether the move is perfect, then the original robot icon is displayed without change.
 
-## Gameplay Settings
-
-When the game successfully loads data from the Perfect Database, the following settings in Settings become inactive:
-```
-General Setting
-    Difficulty level
-    AI thinking time
-    Algorithm
-    Draw on the human experience
-    Consider mobility of pieces
-    Passive
-```
-If the game fails to load the data, these configurations will be active and applicable.
+If the Algorithm option is set to `Random`, the program will not use the traditional algorithm for calculation but will directly consult the Perfect Database. When the option `General Settings -> AI's playstyle -> Passive` is not enabled, the program will try to ensure that at the end of the game, the number of its pieces is as many as possible compared to the opponent’s pieces, while ensuring a no-loss situation. If the `Passive` option is enabled, then the program, while ensuring a no-loss situation, will not actively try to maximize the number of its pieces relative to the opponent’s pieces.
 
 ## Notes
 

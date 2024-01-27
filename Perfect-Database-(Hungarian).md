@@ -2,7 +2,7 @@
 
 ## Bevezetés
 
-Ez a Wiki arra hivatott, hogy útmutatót nyújtson a felhasználóknak a [tökéletes adatbázis](http://compalg.inf.elte.hu/~ggevay/mills/index.php) letöltéséhez és használatához a Kilenc Malom és a Tizenkét Malom játékhoz, támogatást nyújtva az Android, iOS, Windows és Linux verziókhoz. Meg kell jegyezni, hogy az adatbázis az alapvető szabályokhoz van optimalizálva; a nem szabványos szabálykészletek alkalmazása csökkentheti a játékerőt.
+Ez a Wiki arra hivatott, hogy útmutatót nyújtson a felhasználóknak a [tökéletes adatbázis](http://compalg.inf.elte.hu/~ggevay/mills/index.php) letöltéséhez és használatához a Kilenc Malom és a Tizenkét Malom játékhoz. Meg kell jegyezni, hogy az adatbázis az alapvető szabályokhoz van optimalizálva; a nem szabványos szabálykészletek alkalmazása csökkentheti a játékerőt.
 
 ## Az Adatbázis Letöltése
 
@@ -59,6 +59,20 @@ Például:
    ```
 
    Ez a parancs egy `strong` nevű szimbolikus linket hoz létre `D:\users\user\Documents`-ben, amely az `E:` meghajtón található `E:\Std_DD_89adjusted` `strong` mappára mutat.
+
+### macOS rendszerekhez
+
+**Átvitel az eszközre**: Kövesse az alábbi lépéseket a `.secval`, `.statistics` és `.sec2` fájlok macOS eszközre történő átviteléhez:
+
+- Indítsa el a Finder alkalmazást a Mac-en.
+
+- Nyomja meg a `Command + Shift + G` billentyűkombinációt. A párbeszédablakban írja be a `~/Library/Containers` utat, majd nyomja meg az enter billentyűt.
+
+- Nyissa meg a `Mill` mappát, majd a `Documents` mappát.
+
+- Hozzon létre egy új mappát `strong` néven, ügyelve arra, hogy ugyanazon a könyvtárszinten legyen, mint a `Sanmill` mappa, ha az létezik.
+
+- Másolja a `.secval`, `.statistics` és `.sec2` fájlokat a `strong` mappába.
 
 ### Linuxra
 

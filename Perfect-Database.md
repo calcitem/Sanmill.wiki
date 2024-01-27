@@ -13,7 +13,7 @@
 
 ## Introduction
 
-This Wiki is tailored to guide users through the process of downloading and employing the [perfect database](http://compalg.inf.elte.hu/~ggevay/mills/index.php) for Nine Men's Morris and Twelve Men's Morris, with support extended to Android, iOS, Windows, and Linux versions. It should be noted that the database is optimized for the standard rules of the game; applying it to non-standard rule sets may result in diminished playing strength.
+This Wiki is tailored to guide users through the process of downloading and employing the [perfect database](http://compalg.inf.elte.hu/~ggevay/mills/index.php) for Nine Men's Morris and Twelve Men's Morris. It should be noted that the database is optimized for the standard rules of the game; applying it to non-standard rule sets may result in diminished playing strength.
 
 ## Downloading the Database
 
@@ -68,6 +68,20 @@ For example:
    ```
 
    This command creates a symbolic link named `strong` in `D:\users\user\Documents`, pointing to the `strong` folder on the `E:` drive at `E:\Std_DD_89adjusted`.
+
+### For macOS
+
+**Transfer to Device**: Follow these steps to transfer the `.secval`, `.statistics`, and `.sec2` files to your macOS device:
+
+- Launch Finder on your Mac.
+
+- Press `Command + Shift + G`. In the dialog box, enter `~/Library/Containers` and press return.
+
+- Open the `Mill` directory, then the `Documents` directory.
+
+- Create a new folder named `strong`, ensuring it is at the same directory level as the `Sanmill` folder, if present.
+
+- Copy the `.secval`, `.statistics`, and `.sec2` files into the `strong` folder.
 
 ### For Linux
 

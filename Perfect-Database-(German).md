@@ -2,7 +2,7 @@
 
 ## Einführung
 
-Dieses Wiki ist darauf ausgerichtet, Benutzer durch den Prozess des Herunterladens und Verwendens der [Perfekten Datenbank](http://compalg.inf.elte.hu/~ggevay/mills/index.php) für Neun-Mann-Morris und Zwölf-Mann-Morris zu führen, mit Unterstützung für Android-, iOS-, Windows- und Linux-Versionen. Es sollte beachtet werden, dass die Datenbank für die Standardregeln des Spiels optimiert ist; ihre Anwendung auf nicht-standardisierte Regelwerke kann zu einer verringerten Spielstärke führen.
+Dieses Wiki ist darauf ausgerichtet, Benutzer durch den Prozess des Herunterladens und Verwendens der [Perfekten Datenbank](http://compalg.inf.elte.hu/~ggevay/mills/index.php) für Neun-Mann-Morris und Zwölf-Mann-Morris zu führen. Es sollte beachtet werden, dass die Datenbank für die Standardregeln des Spiels optimiert ist; ihre Anwendung auf nicht-standardisierte Regelwerke kann zu einer verringerten Spielstärke führen.
 
 ## Herunterladen der Datenbank
 
@@ -59,6 +59,20 @@ Zum Beispiel:
    ```
 
    Dieser Befehl erstellt eine symbolische Verknüpfung namens `strong` in `D:\users\user\Documents`, die auf den `strong`-Ordner auf dem `E:`-Laufwerk unter `E:\Std_DD_89adjusted` verweist.
+
+### Für macOS
+
+**Übertragung auf das Gerät**: Befolgen Sie diese Schritte, um die Dateien `.secval`, `.statistics` und `.sec2` auf Ihr macOS-Gerät zu übertragen:
+
+- Starten Sie den Finder auf Ihrem Mac.
+
+- Drücken Sie `Befehlstaste + Umschalttaste + G`. Geben Sie im Dialogfeld `~/Library/Containers` ein und drücken Sie die Eingabetaste.
+
+- Öffnen Sie das Verzeichnis `Mill`, dann das Verzeichnis `Dokumente`.
+
+- Erstellen Sie einen neuen Ordner namens `strong`, stellen Sie sicher, dass er sich auf dem gleichen Verzeichnisniveau wie der Ordner `Sanmill` befindet, falls vorhanden.
+
+- Kopieren Sie die Dateien `.secval`, `.statistics` und `.sec2` in den Ordner `strong`.
 
 ### Für Linux
 

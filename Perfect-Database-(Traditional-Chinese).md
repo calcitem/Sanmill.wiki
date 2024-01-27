@@ -2,7 +2,7 @@
 
 ## 引言
 
-這個 Wiki 旨在指導用戶下載並使用完美資料庫，以支援標準九子直棋和十二子直棋遊戲，兼容 Android、iOS、Windows 和 Linux 版本。需要注意的是，該資料庫針對標準遊戲規則進行了優化；應用於非標準規則集可能會導致遊戲實力下降。
+這個 Wiki 旨在指導用戶下載並使用完美資料庫，以支援標準九子直棋和十二子直棋遊戲。需要注意的是，該資料庫針對標準遊戲規則進行了優化；應用於非標準規則集可能會導致遊戲實力下降。
 
 ## 下載資料庫
 
@@ -57,6 +57,20 @@
    ```
 
    此命令在 `D:\users\user\Documents` 中創建名為 `strong` 的符號連結，指向 `E:` 驅動器上的 `E:\Std_DD_89adjusted` 中的 `strong` 文件夾。
+
+### macOS 設備
+
+**傳輸至裝置**: 請依照以下步驟將 `.secval`、`.statistics` 與 `.sec2` 檔案傳輸至您的 macOS 裝置：
+
+- 在您的 Mac 上啟動 Finder。
+
+- 按下 `Command + Shift + G`。在對話框中輸入 `~/Library/Containers` 並按下回車。
+
+- 打開 `Mill` 目錄，接著打開 `Documents` 目錄。
+
+- 創建一個名為 `strong` 的新資料夾，確保其與存在的 `Sanmill` 資料夾處於相同的目錄層級。
+
+- 將 `.secval`、`.statistics` 與 `.sec2` 檔案複製到 `strong` 資料夾中。
 
 ### Linux 設備
 

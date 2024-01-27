@@ -108,9 +108,9 @@ Por ejemplo:
 
    ```bash
    ln -s /mnt/other_partition/Std_DD_89adjusted ~/Documents/strong
-   ``
+   ```
 
-`Este comando vincula la carpeta `strong` en `/mnt/other_partition/Std_DD_89adjusted` a un enlace simbólico en tu directorio `~/Documents`. El sistema tratará el enlace simbólico como si fuera la carpeta real.
+Este comando vincula la carpeta `strong` en `/mnt/other_partition/Std_DD_89adjusted` a un enlace simbólico en tu directorio `~/Documents`. El sistema tratará el enlace simbólico como si fuera la carpeta real.
 
 **Nota**: Asegúrate de tener los permisos necesarios para crear carpetas y enlaces simbólicos en las ubicaciones que elijas. Si es necesario, usa `sudo` para privilegios administrativos. También, recuerda reemplazar las rutas de ejemplo con rutas reales relevantes a tu sistema.
 

@@ -2,7 +2,7 @@
 
 ## Introducción
 
-Este Wiki está diseñado para guiar a los usuarios a través del proceso de descarga y empleo de la [base de datos perfecta](http://compalg.inf.elte.hu/~ggevay/mills/index.php) para Nine Men's Morris y Twelve Men's Morris, con soporte extendido a las versiones de Android, iOS, Windows y Linux. Cabe señalar que la base de datos está optimizada para las reglas estándar del juego; aplicarlo a conjuntos de reglas no estándar puede resultar en una disminución de la fuerza de juego.
+Este Wiki está diseñado para guiar a los usuarios a través del proceso de descarga y empleo de la [base de datos perfecta](http://compalg.inf.elte.hu/~ggevay/mills/index.php) para Nine Men's Morris y Twelve Men's Morris. Cabe señalar que la base de datos está optimizada para las reglas estándar del juego; aplicarlo a conjuntos de reglas no estándar puede resultar en una disminución de la fuerza de juego.
 
 ## Descargando la base de datos
 
@@ -39,6 +39,20 @@ Descargue el archivo: utilice el archivo torrent descargado para completar la de
 3. **Verificar el nivel del directorio**: Asegúrese de que el directorio "fuerte" esté ubicado directamente debajo de la carpeta "Mill". Debe estar en el mismo nivel de directorio que la carpeta `Sanmill`, si dicha carpeta existe.
 
 **Recordatorio**: Asegúrese de que su dispositivo esté desbloqueado y de haberle dado permiso a su Mac para acceder a su dispositivo si se le solicita. Si no ve su dispositivo en Finder, desconéctelo y vuelva a conectarlo, y asegúrese de confiar en la computadora de su dispositivo iOS.
+
+### Para macOS
+
+**Transferir al Dispositivo**: Siga estos pasos para transferir los archivos `.secval`, `.statistics` y `.sec2` a su dispositivo macOS:
+
+- Inicie Finder en su Mac.
+
+- Presione `Comando + Shift + G`. En el cuadro de diálogo, introduzca `~/Library/Containers` y presione retorno.
+
+- Abra el directorio `Mill`, luego el directorio `Documents`.
+
+- Cree una nueva carpeta llamada `strong`, asegurándose de que esté en el mismo nivel de directorio que la carpeta `Sanmill`, si está presente.
+
+- Copie los archivos `.secval`, `.statistics` y `.sec2` en la carpeta `strong`.
 
 ### Para ventanas
 

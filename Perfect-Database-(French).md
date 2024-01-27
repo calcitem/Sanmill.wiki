@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Ce wiki est conçu pour guider les utilisateurs tout au long du processus de téléchargement et d'utilisation de la [base de données parfaite](http://compalg.inf.elte.hu/~ggevay/mills/index.php) pour Nine Men's Morris et Twelve Men's Morris, avec prise en charge étendue aux versions Android, iOS, Windows et Linux. Il est à noter que la base de données est optimisée pour les règles standards du jeu ; l’appliquer à des ensembles de règles non standard peut entraîner une diminution de la force de jeu.
+Ce wiki est conçu pour guider les utilisateurs tout au long du processus de téléchargement et d'utilisation de la [base de données parfaite](http://compalg.inf.elte.hu/~ggevay/mills/index.php) pour Nine Men's Morris et Twelve Men's Morris. Il est à noter que la base de données est optimisée pour les règles standards du jeu ; l’appliquer à des ensembles de règles non standard peut entraîner une diminution de la force de jeu.
 
 ## Téléchargement de la base de données
 
@@ -57,6 +57,20 @@ Par exemple:
     ```
 
     Cette commande crée un lien symbolique nommé `strong` dans `D:\users\user\Documents`, pointant vers le dossier `strong` sur le lecteur `E:` à `E:\Std_DD_89adjusted`.
+
+### Pour macOS
+
+**Transfert vers l'appareil** : Suivez ces étapes pour transférer les fichiers `.secval`, `.statistics` et `.sec2` sur votre appareil macOS :
+
+- Lancez Finder sur votre Mac.
+
+- Appuyez sur `Commande + Maj + G`. Dans la boîte de dialogue, saisissez `~/Library/Containers` et appuyez sur retour.
+
+- Ouvrez le dossier `Mill`, puis le dossier `Documents`.
+
+- Créez un nouveau dossier nommé `strong`, en vous assurant qu'il est au même niveau de répertoire que le dossier `Sanmill`, s'il est présent.
+
+- Copiez les fichiers `.secval`, `.statistics` et `.sec2` dans le dossier `strong`.
 
 ### Pour Linux
 

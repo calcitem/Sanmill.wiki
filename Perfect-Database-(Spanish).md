@@ -40,47 +40,83 @@ Descargue el archivo: utilice el archivo torrent descargado para completar la de
 
 **Recordatorio**: Asegúrese de que su dispositivo esté desbloqueado y de haberle dado permiso a su Mac para acceder a su dispositivo si se le solicita. Si no ve su dispositivo en Finder, desconéctelo y vuelva a conectarlo, y asegúrese de confiar en la computadora de su dispositivo iOS.
 
+### Para Windows
+
+**Transferencia de Archivos**: Copia los archivos descargados `.secval`, `.statistics` y `.sec2` a la carpeta `strong` ubicada en el directorio "Documentos". Si la carpeta `strong` no existe, créala asegurándote de que el nombre sea exactamente `strong` (**NO** `Strong`), y asegúrate de que no haya subdirectorios dentro de la carpeta `strong`.
+
+**Manejo de Espacio Insuficiente con Enlaces Simbólicos**: Si el espacio en disco donde reside tu carpeta "Documentos" es insuficiente, puedes crear la carpeta `strong` real en otro disco y crear un enlace simbólico a ella en el directorio "Documentos".
+
+Por ejemplo:
+1. Crea una carpeta en otro disco (como en el disco `E:`), con la ruta `E:\Std_DD_89adjusted`.
+2. Coloca los archivos `.secval`, `.statistics` y `.sec2` en `E:\Std_DD_89adjusted`.
+3. Abre el Símbolo del Sistema (como administrador).
+4. Asumiendo que la ruta real de tus "Documentos" es `D:\users\user\Documents`, ejecuta el siguiente comando:
+
+   ```cmd
+   mklink /D "D:\users\user\Documents\strong" "E:\Std_DD_89adjusted"
+   ```
+
+   Este comando crea un enlace simbólico llamado `strong` en `D:\users\user\Documents`, apuntando a la carpeta `strong` en el disco `E:` en `E:\Std_DD_89adjusted`.
+
 ### Para macOS
 
-**Transferir al Dispositivo**: Siga estos pasos para transferir los archivos `.secval`, `.statistics` y `.sec2` a su dispositivo macOS:
+**Transferencia al Dispositivo**: Sigue estos pasos para transferir los archivos `.secval`, `.statistics` y `.sec2` a tu dispositivo macOS:
 
-- Inicie Finder en su Mac.
+- Inicia Finder en tu Mac.
 
-- Presione `Comando + Shift + G`. En el cuadro de diálogo, introduzca `~/Library/Containers` y presione retorno.
+- Presiona `Command + Shift + G`. En el cuadro de diálogo, introduce `~/Library/Containers` y presiona retorno.
 
-- Abra el directorio `Mill`, luego el directorio `Documents`.
+- Abre el directorio `Mill`, luego el directorio `Documents`.
 
-- Cree una nueva carpeta llamada `strong`, asegurándose de que esté en el mismo nivel de directorio que la carpeta `Sanmill`, si está presente.
+- Crea una nueva carpeta llamada `strong`, asegurándote de que esté al mismo nivel del directorio que la carpeta `Sanmill`, si está presente.
 
-- Copie los archivos `.secval`, `.statistics` y `.sec2` en la carpeta `strong`.
+- Copia los archivos `.secval`, `.statistics` y `.sec2` en la carpeta `strong`.
 
-### Para ventanas
+### Para Linux
 
-**Transferencia de archivos**: Copie los archivos descargados `.secval`, `.statistics` y `.sec2` a la carpeta `strong` ubicada en el directorio "Documentos". Si la carpeta "fuerte" no existe, cree una, asegurándose de que el nombre sea exactamente "fuerte" (**NO** "Fuerte") y asegúrese de que no haya subdirectorios dentro de la carpeta "fuerte".
+**Transferencia de Archivos**: Para transferir los archivos `.secval`, `.statistics` y `.sec2` en un sistema Linux, sigue estos pasos:
 
-**Manejo de espacio insuficiente con enlaces simbólicos**: si tiene espacio limitado en su directorio de inicio, puede crear un enlace simbólico a la carpeta "fuerte" ubicada en otra partición o unidad. Así es cómo:
-
-1. Cree una carpeta en otra ubicación (por ejemplo, en otra unidad o partición montada). Por ejemplo:
+1. **Localiza o Crea la Carpeta `strong`**: La carpeta `strong` debe estar ubicada en el directorio principal de tu usuario, típicamente bajo `~/Documents`. Si esta carpeta no existe, créala usando el siguiente comando en la terminal:
    
-    ```golpecito
-    mkdir /mnt/other_partition/Std_DD_89adjusted
-    ```
+   ```bash
+   mkdir -p ~/Documents/strong
+   ```
 
-2. Mueva o copie sus archivos `.secval`, `.statistics` y `.sec2` a esta nueva ubicación.
+   Asegúrate de que el nombre de la carpeta sea exactamente `strong` (**NO** `Strong`). La distinción entre mayúsculas y minúsculas es importante en los sistemas de archivos de Linux.
 
-3. Cree un enlace simbólico en su directorio `~/Documentos` que apunte a esta nueva carpeta `fuerte`:
+2. **Copia los Archivos**: Copia los archivos descargados a la carpeta `strong`. Puedes hacer esto usando la línea de comandos o un administrador de archivos. Para la línea de comandos, usa:
 
-    ```golpecito
-    ln -s /mnt/other_partition/Std_DD_89adjusted ~/Documentos/strong
-    ```
+   ```bash
+   cp Std_DD_89adjusted/*.secval Std_DD_89adjusted/*.statistics Std_DD_89adjusted/*.sec2 ~/Documents/strong/
+   ```
 
-    Este comando vincula la carpeta `strong` en `/mnt/other_partition/Std_DD_89adjusted` a un enlace simbólico en su directorio `~/Documents`. El sistema tratará el enlace simbólico como si fuera la carpeta real.
+   Reemplaza `Std_DD_89adjusted` con la ruta real donde están ubicados tus archivos.
 
-**Nota**: Asegúrese de tener los permisos necesarios para crear carpetas y enlaces simbólicos en las ubicaciones que elija. Si es necesario, utilice `sudo` para privilegios administrativos. Además, recuerde reemplazar las rutas de ejemplo con rutas reales relevantes para su sistema.
+3. **Sin Subdirectorios**: Asegúrate de que no haya subdirectorios dentro de la carpeta `strong`. Todos los archivos deben estar directamente dentro de esta carpeta.
 
-## Uso parcial de archivos para almacenamiento limitado
+**Manejo de Espacio Insuficiente con Enlaces Simbólicos**: Si tienes espacio limitado en tu directorio principal, puedes crear un enlace simbólico a la carpeta `strong` ubicada en otra partición o disco. Así es cómo:
 
-Si tiene espacio de almacenamiento o disco limitado, puede optar por copiar solo una parte de los archivos `.sec2` al directorio. El juego utilizará datos de los archivos `.sec2` si los encuentra. Si los archivos `.sec2` no están presentes, el juego volverá a utilizar la IA tradicional.
+1. Crea una carpeta en otra ubicación (por ejemplo, en otro disco o partición montada). Por ejemplo:
+   
+   ```bash
+   mkdir /mnt/other_partition/Std_DD_89adjusted
+   ```
+
+2. Mueve o copia tus archivos `.secval`, `.statistics` y `.sec2` a esta nueva ubicación.
+
+3. Crea un enlace simbólico en tu directorio `~/Documents` apuntando a esta nueva carpeta `strong`:
+
+   ```bash
+   ln -s /mnt/other_partition/Std_DD_89adjusted ~/Documents/strong
+   ``
+
+`Este comando vincula la carpeta `strong` en `/mnt/other_partition/Std_DD_89adjusted` a un enlace simbólico en tu directorio `~/Documents`. El sistema tratará el enlace simbólico como si fuera la carpeta real.
+
+**Nota**: Asegúrate de tener los permisos necesarios para crear carpetas y enlaces simbólicos en las ubicaciones que elijas. Si es necesario, usa `sudo` para privilegios administrativos. También, recuerda reemplazar las rutas de ejemplo con rutas reales relevantes a tu sistema.
+
+## Uso Parcial de Archivos para Almacenamiento Limitado
+
+Si tienes espacio limitado en disco o almacenamiento, puedes optar por copiar solo una parte de los archivos `.sec2` al directorio. El juego utilizará datos de los archivos `.sec2` si se encuentran. Si los archivos `.sec2` no están presentes, el juego volverá a usar la IA tradicional.
 
 ## Usando la base de datos perfecta
 

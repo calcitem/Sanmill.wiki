@@ -1,4 +1,4 @@
-# The Sanmill Roadmap 2022
+# The Sanmill Roadmap
 
 Our roadmap typically looks out 12-18 months and we establish topics we want to work on. We don't start with our roadmap on a blank sheet. We develop it based on what we heard from you in issues, in face-to-face discussions, Telegram, and Twitter.
 
@@ -27,20 +27,14 @@ Before we go into the details, let's start with our values that guide the develo
 - Allow for CLI / UI co-existence and interplay whenever possible.
 - Although we limit the default UI choices authors can make, authors can write powerful themes such as one that turn Sanmill into an app with bells and whistles.
 
-## Themes for 2022
+## Themes
 
-For 2022, we'll particularly focus in the following themes.
+We'll particularly focus in the following themes.
 
 - Continue on our journey to be the best mill game app for anyone
 - Update the infrastructure of our app; start the process of visual updates
 
 <!-- BEGIN -->
-
-## Iteration Plan
-
-[Iteration Plan for Q1 2022](https://github.com/calcitem/Sanmill/issues/529)
-
-[Iteration Plan for Q2 2022](https://github.com/calcitem/Sanmill/issues/530)
 
 ## Summary
 

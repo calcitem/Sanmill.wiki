@@ -9,6 +9,7 @@
 [![Russian](https://img.shields.io/badge/Русский-blue.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Russian))
 [![SChinese](https://img.shields.io/badge/简体中文-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Chinese))
 [![TChinese](https://img.shields.io/badge/繁體中文-blue.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Traditional-Chinese))
+[![Korean](https://img.shields.io/badge/한국인-purple.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Korean))
 [![Japanese](https://img.shields.io/badge/日本語-red.svg)](https://github.com/calcitem/Sanmill/wiki/Perfect-Database-(Japanese))
 
 ## Introduction

@@ -8,7 +8,7 @@ Este Wiki está diseñado para guiar a los usuarios a través del proceso de des
 
 Enlace de descarga de la base de datos: haga clic en el enlace a continuación para obtener el archivo torrent y descargar la base de datos perfecta.
 
-- [Base de datos estándar ultrafuerte](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 GB comprimidos, 78 GB sin comprimir) - Este archivo de base de datos completo es bastante grande. Para una experiencia inicial, puede comenzar con esta versión más pequeña: [strong.zip](https://github.com/calcitem/Sanmill/files/13765262/strong.zip) (una versión pequeña).
+- [Base de datos estándar ultrafuerte](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 GB comprimidos, 78 GB sin comprimir) - Este archivo de base de datos completo es bastante grande. Para una experiencia inicial, puede comenzar con esta versión más pequeña: [strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip) (una versión pequeña).
 - [Base de datos ultrafuerte de Morabaraba (FBD)](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (41 GB comprimidos, 324 GB sin comprimir) (FBD significa que un tablero completo resulta en un empate)
 
 Descargue el archivo: utilice el archivo torrent descargado para completar la descarga y acceder a los archivos de la base de datos.

@@ -8,7 +8,7 @@ Este Wiki é adaptado para orientar os usuários através do processo de downloa
 
 Link para download do banco de dados: Clique no link abaixo do arquivo torrent para baixar o banco de dados perfeito.
 
-- [Banco de dados ultra-forte padrão](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 GB compactado, 78 GB descompactado) - Este arquivo de banco de dados completo é bastante grande. Para uma experiência inicial, você pode começar com esta versão menor: [strong.zip](https://github.com/calcitem/Sanmill/files/13765262/strong.zip) (uma versão pequena).
+- [Banco de dados ultra-forte padrão](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 GB compactado, 78 GB descompactado) - Este arquivo de banco de dados completo é bastante grande. Para uma experiência inicial, você pode começar com esta versão menor: [strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip) (uma versão pequena).
 - [Banco de dados ultra-forte Morabaraba (FBD)](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (41 GB compactado, 324 GB descompactado) (FBD significa que um Full Board resulta em um empate)
 
 Baixe o arquivo: Use o arquivo torrent baixado para concluir o download e acessar os arquivos do banco de dados.

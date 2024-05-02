@@ -8,7 +8,7 @@ Dieses Wiki ist darauf ausgerichtet, Benutzer durch den Prozess des Herunterlade
 
 Link zum Herunterladen der Datenbank: Klicken Sie auf den untenstehenden Link, um die perfekte Datenbank über die Torrent-Datei herunterzuladen.
 
-- [Standard Ultra-starke Datenbank](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 GB komprimiert, 78 GB nicht komprimiert) - Diese vollständige Datenbankdatei ist ziemlich groß. Für ein erstes Erlebnis können Sie mit dieser kleineren Version beginnen: [strong.zip](https://github.com/calcitem/Sanmill/files/13765262/strong.zip) (eine winzige Version).
+- [Standard Ultra-starke Datenbank](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 GB komprimiert, 78 GB nicht komprimiert) - Diese vollständige Datenbankdatei ist ziemlich groß. Für ein erstes Erlebnis können Sie mit dieser kleineren Version beginnen: [strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip) (eine winzige Version).
 - [Morabaraba (FBD) Ultra-starke Datenbank](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (41 GB komprimiert, 324 GB nicht komprimiert) (FBD bedeutet, dass ein vollständig besetztes Brett in einem Unentschieden resultiert)
 
 Datei herunterladen: Verwenden Sie die heruntergeladene Torrent-Datei, um den Download abzuschließen und auf die Datenbankdateien zuzugreifen.

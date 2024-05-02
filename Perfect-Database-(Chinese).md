@@ -8,7 +8,7 @@
 
 数据库下载链接：点击下面的链接下载完美数据库的种子文件。
 
-- [标准九子直棋超强数据库](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent)（压缩后12 GB，解压后78 GB）- 这个完整的数据库文件非常大。作为初次体验，您可以从这个精简版本开始：[strong.zip](https://github.com/calcitem/Sanmill/files/13765262/strong.zip)（一个很小的版本）。
+- [标准九子直棋超强数据库](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent)（压缩后12 GB，解压后78 GB）- 这个完整的数据库文件非常大。作为初次体验，您可以从这个精简版本开始：[strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip)（一个很小的版本）。
 - [标准十二子直棋 (FBD) 超强数据库](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent)（压缩后41 GB，解压后324 GB）（FBD 意味着全棋盘导致平局）
 
 下载文件：使用下载的种子文件完成下载并访问数据库文件。

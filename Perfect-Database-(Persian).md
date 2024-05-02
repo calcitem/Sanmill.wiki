@@ -8,7 +8,7 @@
 
 لینک دانلود پایگاه داده: برای دانلود پایگاه داده ایده‌آل، روی لینک زیر کلیک کنید تا فایل تورنت دانلود شود.
 
-- [پایگاه داده فوق‌العاده قوی استاندارد](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 گیگابایت فشرده، 78 گیگابایت غیرفشرده) - این فایل پایگاه داده کامل بسیار بزرگ است. برای تجربه اولیه، ممکن است با این نسخه کوچکتر شروع کنید: [strong.zip](https://github.com/calcitem/Sanmill/files/13765262/strong.zip) (نسخه بسیار کوچک).
+- [پایگاه داده فوق‌العاده قوی استاندارد](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 گیگابایت فشرده، 78 گیگابایت غیرفشرده) - این فایل پایگاه داده کامل بسیار بزرگ است. برای تجربه اولیه، ممکن است با این نسخه کوچکتر شروع کنید: [strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip) (نسخه بسیار کوچک).
 - [پایگاه داده فوق‌العاده قوی Morabaraba (FBD)](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (41 گیگابایت فشرده، 324 گیگابایت غیرفشرده) (FBD به معنای این است که یک صفحه کامل منجر به مساوی می‌شود)
 
 دانلود فایل: از فایل تورنت دانلود شده برای تکمیل دانلود و دسترسی به فایل‌های پایگاه داده استفاده کنید.

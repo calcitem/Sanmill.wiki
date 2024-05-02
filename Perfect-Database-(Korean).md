@@ -8,7 +8,7 @@
 
 데이터베이스 다운로드 링크: 아래 링크를 클릭하여 토렌트 파일을 다운로드하고 완벽한 데이터베이스를 다운로드하세요.
 
-- [표준 초강력 데이터베이스](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (압축 시 12GB, 압축 해제 시 78GB) - 이 전체 데이터베이스 파일은 상당히 큽니다. 처음 경험을 위해, 이 작은 버전부터 시작할 수 있습니다: [strong.zip](https://github.com/calcitem/Sanmill/files/13765262/strong.zip) (작은 버전).
+- [표준 초강력 데이터베이스](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (압축 시 12GB, 압축 해제 시 78GB) - 이 전체 데이터베이스 파일은 상당히 큽니다. 처음 경험을 위해, 이 작은 버전부터 시작할 수 있습니다: [strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip) (작은 버전).
 - [모라바라바 (FBD) 초강력 데이터베이스](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (압축 시 41GB, 압축 해제 시 324GB) (FBD는 전체 보드가 무승부를 의미함)
 
 파일 다운로드: 다운로드한 토렌트 파일을 사용하여 다운로드를 완료하고 데이터베이스 파일에 접근하세요.

@@ -8,7 +8,7 @@
 
 データベースのダウンロードリンク：以下のリンクから完璧なデータベースのシードファイルをダウンロードしてください。
 
-- [標準超強データベース](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent)（圧縮後12GB、解凍後78GB）- この完全なデータベースファイルは非常に大きいです。初めての体験として、この小さなバージョンから始めることができます：[strong.zip](https://github.com/calcitem/Sanmill/files/13765262/strong.zip)（小さなバージョン）。
+- [標準超強データベース](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent)（圧縮後12GB、解凍後78GB）- この完全なデータベースファイルは非常に大きいです。初めての体験として、この小さなバージョンから始めることができます：[strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip)（小さなバージョン）。
 - [Morabaraba (FBD) 超強データベース](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent)（圧縮後41GB、解凍後324GB）（FBDはフルボードドローを意味します）
 
 ダウンロードファイル：ダウンロードしたシードファイルを使用してダウンロードを完了し、データベースファイルにアクセスします。

@@ -10,6 +10,7 @@ Link para download do banco de dados: Clique no link abaixo do arquivo torrent p
 
 - [Banco de dados ultra-forte padrão](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 GB compactado, 78 GB descompactado) - Este arquivo de banco de dados completo é bastante grande. Para uma experiência inicial, você pode começar com esta versão menor: [strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip) (uma versão pequena).
 - [Banco de dados ultra-forte Morabaraba (FBD)](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (41 GB compactado, 324 GB descompactado) (FBD significa que um Full Board resulta em um empate)
+- [Banco de dados ultraforte Lasker Morris](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Lasker_Ultra-strong_1.1.0.torrent) (59 GB comprimido, 389 GB descomprimido)
 
 Baixe o arquivo: Use o arquivo torrent baixado para concluir o download e acessar os arquivos do banco de dados.
 

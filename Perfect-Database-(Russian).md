@@ -10,6 +10,7 @@
 
 - [Стандартная сверхнадежная база данных](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 ГБ со сжатием, 78 ГБ без сжатия) - Этот полный файл базы данных довольно большой. Для начального опыта вы можете начать с этой уменьшенной версии: [strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip) (миниатюрная версия).
 - [Сверхнадежная база данных Морабараба (FBD)](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (41 ГБ со сжатием, 324 ГБ) несжатый) (FBD означает, что полный пансион приводит к ничьей)
+- [Ультрасильная база данных Ласкера Морриса](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Lasker_Ultra-strong_1.1.0.torrent) (59 ГБ сжатых, 389 ГБ несжатых)
 
 Загрузите файл: используйте загруженный торрент-файл для завершения загрузки и доступа к файлам базы данных.
 

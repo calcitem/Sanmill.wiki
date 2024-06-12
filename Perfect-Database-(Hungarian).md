@@ -10,6 +10,7 @@ Adatbázis Letöltési Link: Kattintson az alábbi linkre a tökéletes adatbáz
 
 - [Standard Ultra-erős Adatbázis](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 GB tömörítve, 78 GB tömörítetlen) - Ez a teljes adatbázis fájl meglehetősen nagy. Kezdeti tapasztalatokhoz kezdhet ezzel a kisebb verzióval: [strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip) (egy kis verzió).
 - [Morabaraba (FBD) Ultra-erős Adatbázis](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (41 GB tömörítve, 324 GB tömörítetlen) (FBD azt jelenti, hogy Teljes Tábla döntetlent eredményez)
+- [Lasker Morris Ultra-erős Adatbázis](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Lasker_Ultra-strong_1.1.0.torrent) (59 GB tömörített, 389 GB tömörítetlen)
 
 Fájl Letöltése: Használja a letöltött torrent fájlt az adatbázis fájlokhoz való hozzáférés és a letöltés befejezéséhez.
 

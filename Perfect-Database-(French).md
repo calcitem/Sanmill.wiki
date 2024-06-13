@@ -34,10 +34,10 @@ Téléchargez le fichier : utilisez le fichier torrent téléchargé pour termi
     - Votre appareil devrait apparaître dans la barre latérale du Finder sous « Emplacements ».
     - Cliquez sur votre appareil pour l'ouvrir.
     - Dans le menu supérieur de la fenêtre du Finder, sélectionnez « Fichiers ».
-    - Faites défiler vers le bas pour trouver l'application « Mill » dans la liste.
-    - Faites glisser et déposez le répertoire `strong` dans le dossier `Mill`.
+    - Faites défiler vers le bas pour trouver l'application « Moulin » dans la liste.
+    - Faites glisser et déposez le répertoire `strong` dans le dossier `Moulin`.
 
-3. **Vérifier le niveau du répertoire** : Assurez-vous que le répertoire « strong » est placé directement sous le dossier « Mill ». Il doit se trouver au même niveau de répertoire que le dossier « Sanmill », si un tel dossier existe.
+3. **Vérifier le niveau du répertoire** : Assurez-vous que le répertoire « strong » est placé directement sous le dossier « Moulin ». Il doit se trouver au même niveau de répertoire que le dossier « Sanmill », si un tel dossier existe.
 
 **Rappel** : assurez-vous que votre appareil est déverrouillé et que vous avez autorisé votre Mac à accéder à votre appareil si vous y êtes invité. Si vous ne voyez pas votre appareil dans le Finder, déconnectez-le et reconnectez-le, et assurez-vous de faire confiance à l'ordinateur sur votre appareil iOS.
 

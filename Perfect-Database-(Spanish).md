@@ -34,10 +34,10 @@ Descargue el archivo: utilice el archivo torrent descargado para completar la de
     - Su dispositivo debería aparecer en la barra lateral del Finder en "Ubicaciones".
     - Haz clic en tu dispositivo para abrirlo.
     - En el menú superior de la ventana del Finder, seleccione "Archivos".
-    - Desplácese hacia abajo para encontrar la aplicación "Mill" en la lista.
-    - Arrastre y suelte el directorio `strong` en la carpeta `Mill`.
+    - Desplácese hacia abajo para encontrar la aplicación "Molino" en la lista.
+    - Arrastre y suelte el directorio `strong` en la carpeta `Molino`.
 
-3. **Verificar el nivel del directorio**: Asegúrese de que el directorio "fuerte" esté ubicado directamente debajo de la carpeta "Mill". Debe estar en el mismo nivel de directorio que la carpeta `Sanmill`, si dicha carpeta existe.
+3. **Verificar el nivel del directorio**: Asegúrese de que el directorio "fuerte" esté ubicado directamente debajo de la carpeta "Molino". Debe estar en el mismo nivel de directorio que la carpeta `Sanmill`, si dicha carpeta existe.
 
 **Recordatorio**: Asegúrese de que su dispositivo esté desbloqueado y de haberle dado permiso a su Mac para acceder a su dispositivo si se le solicita. Si no ve su dispositivo en Finder, desconéctelo y vuelva a conectarlo, y asegúrese de confiar en la computadora de su dispositivo iOS.
 

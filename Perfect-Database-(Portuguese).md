@@ -34,10 +34,10 @@ Baixe o arquivo: Use o arquivo torrent baixado para concluir o download e acessa
     - Seu dispositivo deve aparecer na barra lateral do Finder em “Locais”.
     - Clique no seu dispositivo para abri-lo.
     - No menu superior da janela do Finder, selecione `Arquivos`.
-    - Role para baixo para encontrar o aplicativo `Mill` na lista.
-    - Arraste e solte o diretório `strong` na pasta `Mill`.
+    - Role para baixo para encontrar o aplicativo `Moinho` na lista.
+    - Arraste e solte o diretório `strong` na pasta `Moinho`.
 
-3. **Verifique o nível do diretório**: Certifique-se de que o diretório `strong` esteja localizado diretamente na pasta `Mill`. Deve estar no mesmo nível de diretório que a pasta `Sanmill`, se tal pasta existir.
+3. **Verifique o nível do diretório**: Certifique-se de que o diretório `strong` esteja localizado diretamente na pasta `Moinho`. Deve estar no mesmo nível de diretório que a pasta `Sanmill`, se tal pasta existir.
 
 **Lembrete**: certifique-se de que seu dispositivo esteja desbloqueado e que você tenha dado permissão ao seu Mac para acessá-lo, se solicitado. Se você não vir seu dispositivo no Finder, desconecte-o e reconecte-o e certifique-se de confiar no computador do seu dispositivo iOS.
 

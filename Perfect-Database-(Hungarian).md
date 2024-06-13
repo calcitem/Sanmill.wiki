@@ -39,7 +39,7 @@ Fájl Letöltése: Használja a letöltött torrent fájlt az adatbázis fájlok
    - Görgessen le a `Mill` alkalmazás megtalálásáig a listán.
    - Húzza át és ejtse a `strong` könyvtárat a `Malom` mappába.
 
-3. **Könyvtár Szintjének Ellenőrzése**: Győződjön meg arról, hogy a `strong` könyvtár közvetlenül a `Mill` mappa alatt helyezkedik el. Ugyanazon a könyvtárszinten kell lennie, mint a `Sanmill` mappának, ha ilyen mappa létezik.
+3. **Könyvtár Szintjének Ellenőrzése**: Győződjön meg arról, hogy a `strong` könyvtár közvetlenül a `Malom` mappa alatt helyezkedik el. Ugyanazon a könyvtárszinten kell lennie, mint a `Sanmill` mappának, ha ilyen mappa létezik.
 
 **Emlékeztető**: Győződjön meg arról, hogy az eszköze feloldva van, és hogy engedélyezte a Mac számára az eszköz elérését, ha arra kéri. Ha nem látja az eszközét a Finderben, kapcsolja le és csatlakoztassa újra, és győződjön meg arról, hogy megbízik a számítógépben az iOS eszközén.
 

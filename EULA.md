@@ -108,7 +108,7 @@ If you and Calcitem Studio have any dispute related to this EULA, both parties s
 
 ## 10. Language
 
-This EULA is available in both **[Simplified Chinese](https://calcitem.github.io/sanmill-legal/privacy-policy_zh.html)** and **English**. In the event of any discrepancy or inconsistency between the two versions, the **Simplified Chinese** version shall prevail and be deemed the most accurate reflection of the parties’ intent.
+This EULA is available in both **[Simplified Chinese](https://calcitem.github.io/sanmill-legal/eula_zh.html)** and **English**. In the event of any discrepancy or inconsistency between the two versions, the **Simplified Chinese** version shall prevail and be deemed the most accurate reflection of the parties’ intent.
 
 ## 11. Changes to This EULA
 

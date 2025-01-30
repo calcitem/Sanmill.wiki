@@ -1,39 +1,121 @@
-# End User License Agreement
+# End User License Agreement (EULA)
 
-Updated date: June 17th, 2021
+Last Updated: January 30, 2025
 
-Welcome to use Sanmill ("the software"), which is maintained and issued by Calcitem Studio and Community.
+**IMPORTANT**: This End User License Agreement (“**EULA**”) is a legal agreement between you (an individual or a legal entity, hereinafter “**you**” or “**user**”) and **Calcitem Studio** (“**Calcitem Studio**,” “**we**,” “**us**,” or “**our**”) regarding your use of the **Mill** application (package name **com.calcitem.sanmill**, hereinafter the “**App**”). By downloading, installing, or using the App, you acknowledge that you have read and agree to be bound by the terms and conditions of this EULA. If you do not agree, do **not** install or use this App and remove it from your device.
 
-The software is integrated by open-source software selected, customized and developed by Calcitem Studio. The software complies to software license agreements of all open-source software, components, and projects, on which the software relies.
+## 1. GPLv3 License and Additional Permission
 
-Please read all rights and limitations stated in this End User License Agreement ("EULA") carefully before using the software. This is a legal Agreement between Calcitem Studio and you (natural person, legal person or other organization). By installing, copying and/or otherwise using the software, you signify your assent to and acceptance of the EULA, and acknowledge that you have read and understood all the terms of the EULA. If you represent an entity, by installing, copying and/or otherwise using the software, you are deemed to accept these terms on behalf of the entity. If you DO NOT agree any term of this agreement, please do not install, download or use the software and its relevant services by any other means.
+1.1 **GPLv3 License**
 
-Unless being replaced by a new version, the EULA applies to any version of Sanmill software and its related updates, and any usage of the source code, regardless the way how the software is delivered.
+The App contains software and/or components distributed under the terms of the [GNU General Public License version 3 (GPLv3)](https://www.gnu.org/licenses/gpl-3.0.en.html). You retain the rights, obligations, and protections provided by the GPLv3 for those components. In the event of any conflict between this EULA and the GPLv3, the GPLv3 shall take precedence for the relevant components.
 
-Compared with their previous version in any components of the software, any part of the source code and object code that are created or modified by Calcitem Studio, attached with the copyright declaration of Calcitem Studio For all purposes of this EULA, using the software includes downloading, installing, copying, redistributing or running a function in other ways.
+1.2 **Additional Permission under GPL Section 7**
 
-**1.** **License Authorization**. Subject to the following terms, Calcitem Studio grants to you a perpetual, worldwide, and non-exclusive license to the software pursuant to this EULA and "GNU General Public License" (Version 3). The software may contain the components compiled by third-party developers in accordance with the corresponding open source licenses (hereinafter referred to as "open source software component"). Each software component is under a open source license located in its source code, which should be conformed to when you use it. Pertaining solely to the software, this EULA does not limit or change your rights or obligations under the license terms applicable to any particular open source software component.
+You are permitted to distribute the software through an app store—even if that store imposes terms and conditions that may be incompatible with the GPL—provided that the source code is also made available under the GPL (with or without this additional permission) through a channel without such restrictive terms. You must still comply with any applicable app store policies (e.g., requirements for modification, innovation, or other guidelines) when distributing the software through that store.
 
-**2.** **Intellectual Property Rights**. The program owned by Calcitem Studio in the software is protected under Copyright Law and other applicable laws.  (1) You shall not remove any copyright mark from the software, meanwhile you shall make the copyright mark exactly as is on all the copies of the software to duly announce the copyright of Calcitem Studio and/or other licensors. (2) Calcitem Studio owns the copyright and other intellectual property rights of the software (including but not limited to any image, picture, flash, word, color, user interface-design, structure), and any copies of the software (except for trademarks and other rights owned by third parties), or Calcitem Studio has the legitimate using rights. (3) The copyright of the software and printing documents are protected under the Copyright Law of PRC and international laws and treaties. (4) You shall not remove or destroy any copyright mark regarding the software. You guarantee that you shall also copy this copyright declaration in all copies of the software (whether in whole or part).
+1.3 **Source Code Availability**
 
-**3.** **Specification**. The use of this software is subject to the laws and this EULA. You are not entitled to perform, including but not limited to use other services provided by the software and Calcitem Studio in any illegal way, for any illegal purpose, or in any inconsistent way with the EULA.
+In accordance with the GPLv3, the App’s source code is available. For instructions on how to obtain the source code, please visit the App’s open-source repository or contact us at **[calcitem@outlook.com](mailto:calcitem@outlook.com)**.
 
-**If you fail to comply with the above provisions, Calcitem Studio does not take any liability, and has the right, in its sole discretion, to terminate, completely or partially suspend, or limit its normal function of the software, and reserves all rights to pursue your actions.**
+1.4 **Redistribution and Renaming**
 
-**4.** **Disclaimer of Warranty**. No any other form of after-sales warranty is applied to the software. To the maximum extent permitted under the applicable law, the software is licensed "as is" by Calcitem Studio without any other assurance and warranties, whether express, implied or statutory, including, but not limited to, any implied warranties of merchantability, non-infringement or fitness for a particular purpose.
+When you redistribute modified copies of the software, you must:
 
-**The software is designed and supplied as a general purpose product and not for the specific use of any user. No software is without errors, so you should always solely be responsible for the risks of using the software. Calcitem Studio does not take any liability for the damages and risks resulting from using or inability to use the software, including, but not limited to direct or indirect personal injuries, commercial profit loss, or any other economic loss.**
+- Comply with all GPLv3 requirements, including providing the modified source code and preserving original copyright notices.
+- Use a name and identifiers sufficiently distinct from "**Calcitem Studio**" or "**Sanmill**" to avoid confusion, unless you obtain prior permission to use these names.
 
-**5.** **Limited Liability. Calcitem Studio is not responsible for any claims or damages arising out of or in connection with the content of the software or others related to the content provided by you or a third party.**
+## 2. Scope of This EULA
 
-**6.** **Right Reservation**. All rights not expressly granted with the software are owned by Calcitem Studio.
+2.1 **Purpose**
 
-**7.** **License Termination**. (1) Calcitem Studio is entitled to terminate the EULA at any time, if any terms or conditions in the EULA are violated. (2) Provided that Calcitem Studio offers you any replaced, revised or upgraded Version of the software attached with a replacement of the EULA, which stipulates that you can use the replaced, revised or upgraded Version of the software under the condition that you accept the replacement of the EULA, Calcitem Studio may terminate this EULA.
+This EULA governs your use of the compiled binary of the App as distributed through app stores or other channels. It is **not** intended to limit or modify any rights you have under the GPLv3. Rather, it clarifies how the App may be used under typical end-user conditions, including references to privacy and liability matters.
 
-**8.** **Jurisdiction and Applicable Law**. The establishment, execution, interpretation and resolution of disputes with respect to the EULA shall be governed by the laws of the P.R.C. **When any dispute arises between Calcitem Studio and the user due to the content or the implement of the EULA, the two parties shall resolve it through friendly negotiation; if the negotiation fails, the user hereby agrees that the dispute shall be resolved in the court located in the jurisdiction where Calcitem Studio resides**.
+2.2 **Third-Party Licenses**
 
-**9.** **Interpretation and Modification**. Calcitem Studio has the right to interpret and modify this EULA to the maximum extent without any violation of all the applicable laws and regulations, as well as the agreements that the software complies with, including "GNU General Public License" (Version 3). It also reserves the right to modify this EULA at any time in accordance with the changes in relevant laws and regulations, as well as the open-source strategies of the community. The modified EULA will be shown in the new version of the software for acceptance before you use it. In the event of a dispute, this EULA terminates and the latest EULA shall prevail. If you do not agree with the changes in the EULA, you can uninstall and delete the software and destroy the relevant information. If you continue to use the software, you are deemed to have accepted the modifications in the EULA.
+Certain components within the App may be separately licensed under different open-source or proprietary licenses. Your use of these components is subject to the respective terms of those licenses, which will prevail in case of conflict with this EULA. Notices for third-party components are included within the App or source repository where applicable.
 
-**10.** **This EULA is published in Simplified Chinese and English. No matter which language version you read, the Simplified Chinese version shall prevail.**
+## 3. Use of the App
 
-**11.** **Contact Us**. If you have any questions regarding this EULA, or need any information, please contact Calcitem Studio at calcitem@outlook.com.
+3.1 **Permitted Uses**
+
+You may download, install, and use the App on compatible devices for any purpose consistent with the GPLv3, including personal, internal business, or commercial usage, in accordance with:
+
+- The terms in this EULA, and
+- Any terms imposed by the application store from which you obtained the App (where applicable).
+
+3.2 **Prohibited Uses**
+
+Except as expressly permitted by the GPLv3 or other relevant open-source licenses (for their respective components), or unless expressly stated in this EULA for any non-GPL content, you shall **not**:
+
+- Use the App in any manner that violates applicable laws or regulations;
+- Distribute, rent, loan, lease, sell, sublicense, or otherwise transfer the App (or any non-GPL content) in ways not allowed by its respective licenses;
+- Remove, obscure, or alter any copyright, trademark, or other proprietary notices from the App or its source code copies.
+
+3.3 **Reservation of Rights**
+
+All rights not expressly granted under this EULA or under the GPLv3 are reserved by Calcitem Studio and/or its licensors. If the GPLv3 provides broader rights for certain components, those rights remain intact and unimpaired.
+
+## 4. Privacy
+
+We handle user data in accordance with our **[[Privacy Policy](https://calcitem.github.io/sanmill-legal/privacy-policy.html)]** (“Policy”). We encourage you to review the Policy for details on how we collect, use, store, or disclose data. By using the App, you acknowledge that you have read and understand our Privacy Policy, but this Policy primarily serves as our statement of how we process personal data; it does **not** impose additional obligations on you.
+
+## 5. Intellectual Property
+
+Unless covered by other open-source licenses, the text, graphics, logos, icons, images, user interface design, and other elements of the App are owned by Calcitem Studio or its licensors and are protected by applicable intellectual property laws. This EULA does not transfer ownership of any intellectual property rights.
+
+## 6. Disclaimer of Warranties
+
+6.1 **As Is**
+
+TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE APP IS PROVIDED ON AN “AS IS” AND “AS AVAILABLE” BASIS, **WITHOUT** WARRANTIES OR CONDITIONS OF ANY KIND—EXPRESS OR IMPLIED. USE OF THE APP IS AT YOUR OWN RISK.
+
+6.2 **Function or Availability**
+
+CALCITEM STUDIO DOES **NOT** WARRANT THAT THE APP WILL MEET YOUR REQUIREMENTS, FUNCTION WITHOUT INTERRUPTION, BE ERROR-FREE, OR THAT ANY DEFECTS WILL BE CORRECTED PROMPTLY.
+
+6.3 **GPLv3 Disclaimer**
+
+FOR ANY COMPONENTS COVERED BY THE GPLV3, ALL WARRANTIES ARE DISCLAIMED AS STATED UNDER GPLV3, UNLESS OTHERWISE REQUIRED BY APPLICABLE LAW.
+
+## 7. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL CALCITEM STUDIO OR ITS AFFILIATES, LICENSORS, OR SUPPLIERS BE LIABLE FOR ANY INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES (INCLUDING BUT NOT LIMITED TO LOSS OF PROFITS, LOSS OF DATA, BUSINESS INTERRUPTION, OR COSTS OF PROCURING SUBSTITUTE SOFTWARE) ARISING OUT OF OR RELATED TO THE USE OR INABILITY TO USE THE APP, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+## 8. Termination
+
+8.1 **Termination by You**
+
+You may terminate this EULA at any time by uninstalling and discontinuing use of the App.
+
+8.2 **Termination by Calcitem Studio**
+
+Calcitem Studio may terminate this EULA and your rights under it immediately if you fail to comply with its terms or any applicable laws. Upon termination, you must cease all use of the App and destroy any copies in your possession.
+
+8.3 **Survival**
+
+Provisions concerning disclaimers, limitations of liability, governing law, dispute resolution, and any other clauses intended by their nature to survive termination will remain in effect.
+
+## 9. Governing Law and Dispute Resolution
+
+9.1 **Governing Law**
+
+The formation, effectiveness, interpretation, and resolution of disputes under this EULA shall be governed by the laws of the **People’s Republic of China**.
+
+9.2 **Dispute Resolution**
+
+If you and Calcitem Studio have any dispute related to this EULA, both parties shall attempt to resolve it amicably through negotiation. Failing such negotiation, either party may file a lawsuit in the people’s court with jurisdiction where **Calcitem Studio** is domiciled.
+
+## 10. Language
+
+This EULA is available in both **[Simplified Chinese](https://calcitem.github.io/sanmill-legal/privacy-policy_zh.html)** and **English**. In the event of any discrepancy or inconsistency between the two versions, the **Simplified Chinese** version shall prevail and be deemed the most accurate reflection of the parties’ intent.
+
+## 11. Changes to This EULA
+
+We may update or modify this EULA from time to time. If any material changes are made, we will provide notice through reasonable means—such as updating the EULA text on the app store listing or via other available channels. The updated EULA will become effective as of the date indicated. By continuing to use the App following such updates, you agree to be bound by the revised EULA.
+
+## 12. Contact Information
+
+If you have questions about this EULA or the App:
+
+- **Email:** [calcitem@outlook.com](mailto:calcitem@outlook.com)

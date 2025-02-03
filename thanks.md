@@ -53,6 +53,7 @@ The following open-source code is referenced:
 - [Stockfish](https://github.com/official-stockfish/Stockfish)
 - [ChessRoad by He Zhaoyun](https://github.com/hezhaoyun/chessroad)
 - [NineChess by liuweilhy](https://github.com/liuweilhy/NineChess)
+- [dartchess](https://github.com/lichess-org/dartchess)
 
 ## Third-party Notices
 

@@ -2,15 +2,15 @@
 
 ## 소개
 
-이 위키는 사용자가 나인 맨즈 모리스(Nine Men's Morris)와 트웰브 맨즈 모리스(Twelve Men's Morris)를 위한 [완벽한 데이터베이스](http://compalg.inf.elte.hu/~ggevay/mills/index.php)를 다운로드하고 사용하는 과정을 안내하기 위해 맞춤 제작되었습니다. **데이터베이스는 게임의 표준 규칙에 최적화되어 있으며, 완벽한 데이터베이스는 현재 모리스 게임만 지원하며, 아직 한국 전통 게임인 곤질고누(참고누) 등은 지원하지 않습니다.**
+이 위키는 사용자가 나인 맨즈 모리스(Nine Men's Morris)와 트웰브 맨즈 모리스(Twelve Men's Morris)를 위한 [완벽한 데이터베이스](https://www.inf.u-szeged.hu/~danner/mills/index.php)를 다운로드하고 사용하는 과정을 안내하기 위해 맞춤 제작되었습니다. **데이터베이스는 게임의 표준 규칙에 최적화되어 있으며, 완벽한 데이터베이스는 현재 모리스 게임만 지원하며, 아직 한국 전통 게임인 곤질고누(참고누) 등은 지원하지 않습니다.**
 
 ## 데이터베이스 다운로드
 
 데이터베이스 다운로드 링크: 아래 링크를 클릭하여 토렌트 파일을 다운로드하고 완벽한 데이터베이스를 다운로드하세요.
 
-- [표준 초강력 데이터베이스](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (압축 시 12GB, 압축 해제 시 78GB) - 이 전체 데이터베이스 파일은 상당히 큽니다. 처음 경험을 위해, 이 작은 버전부터 시작할 수 있습니다: [strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip) (작은 버전).
-- [모라바라바 (FBD) 초강력 데이터베이스](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (압축 시 41GB, 압축 해제 시 324GB) (FBD는 전체 보드가 무승부를 의미함)
-- [라스커 모리스 초강력 데이터베이스](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Lasker_Ultra-strong_1.1.0.torrent) (압축 시 59GB, 압축 해제 시 389GB)
+- [표준 초강력 데이터베이스](https://www.inf.u-szeged.hu/~danner/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (압축 시 12GB, 압축 해제 시 78GB) - 이 전체 데이터베이스 파일은 상당히 큽니다. 처음 경험을 위해, 이 작은 버전부터 시작할 수 있습니다: [strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip) (작은 버전).
+- [모라바라바 (FBD) 초강력 데이터베이스](https://www.inf.u-szeged.hu/~danner/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (압축 시 41GB, 압축 해제 시 324GB) (FBD는 전체 보드가 무승부를 의미함)
+- [라스커 모리스 초강력 데이터베이스](https://www.inf.u-szeged.hu/~danner/mills/dl.php?file=Malom_Lasker_Ultra-strong_1.1.0.torrent) (압축 시 59GB, 압축 해제 시 389GB)
 
 파일 다운로드: 다운로드한 토렌트 파일을 사용하여 다운로드를 완료하고 데이터베이스 파일에 접근하세요.
 

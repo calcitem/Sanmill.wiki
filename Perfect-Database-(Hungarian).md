@@ -145,3 +145,7 @@ A tökéletes adatbázist harmadik felek fejlesztették, különösen [Gábor G�
 Ezeket az utasításokat követve hatékonyan használhatja a tökéletes adatbázist, jelentősen javítva a játékélményét.
 
 Bármilyen kérdés vagy további segítség esetén, kérjük, ne habozzon kapcsolatba lépni velünk.
+
+---
+
+[mills_perfect_db_torrents.zip](https://github.com/user-attachments/files/29007479/mills_perfect_db_torrents.zip)

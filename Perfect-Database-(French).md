@@ -2,15 +2,15 @@
 
 ## Introduction
 
-Ce wiki est conçu pour guider les utilisateurs tout au long du processus de téléchargement et d'utilisation de la [base de données parfaite](http://compalg.inf.elte.hu/~ggevay/mills/index.php) pour Nine Men's Morris et Twelve Men's Morris. Il est à noter que la base de données est optimisée pour les règles standards du jeu ; l’appliquer à des ensembles de règles non standard peut entraîner une diminution de la force de jeu.
+Ce wiki est conçu pour guider les utilisateurs tout au long du processus de téléchargement et d'utilisation de la [base de données parfaite](https://www.inf.u-szeged.hu/~danner/mills/index.php) pour Nine Men's Morris et Twelve Men's Morris. Il est à noter que la base de données est optimisée pour les règles standards du jeu ; l’appliquer à des ensembles de règles non standard peut entraîner une diminution de la force de jeu.
 
 ## Téléchargement de la base de données
 
 Lien de téléchargement de la base de données : cliquez sur le lien ci-dessous pour le fichier torrent afin de télécharger la base de données parfaite.
 
-- [Base de données Standard Ultra-strong](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 Go compressés, 78 Go non compressés) - Ce fichier de base de données complet est assez volumineux. Pour une première expérience, vous pouvez commencer avec cette version plus petite : [strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip) (une version minuscule).
-- [Base de données ultra-forte Morabaraba (FBD)](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (41 Go compressé, 324 Go non compressé) (FBD signifie qu'un tableau complet entraîne un match nul)
-- [Base de données ultra-puissante Lasker Morris](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Lasker_Ultra-strong_1.1.0.torrent) (59 Go compressé, 389 Go non compressé)
+- [Base de données Standard Ultra-strong](https://www.inf.u-szeged.hu/~danner/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 Go compressés, 78 Go non compressés) - Ce fichier de base de données complet est assez volumineux. Pour une première expérience, vous pouvez commencer avec cette version plus petite : [strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip) (une version minuscule).
+- [Base de données ultra-forte Morabaraba (FBD)](https://www.inf.u-szeged.hu/~danner/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (41 Go compressé, 324 Go non compressé) (FBD signifie qu'un tableau complet entraîne un match nul)
+- [Base de données ultra-puissante Lasker Morris](https://www.inf.u-szeged.hu/~danner/mills/dl.php?file=Malom_Lasker_Ultra-strong_1.1.0.torrent) (59 Go compressé, 389 Go non compressé)
 
 Téléchargez le fichier : utilisez le fichier torrent téléchargé pour terminer le téléchargement et accéder aux fichiers de la base de données.
 

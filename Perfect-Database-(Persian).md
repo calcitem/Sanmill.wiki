@@ -2,15 +2,15 @@
 
 ## مقدمه
 
-این ویکی به منظور راهنمایی کاربران برای دانلود و استفاده از [پایگاه داده ایده‌آل](http://compalg.inf.elte.hu/~ggevay/mills/index.php) برای بازی‌های Nine Men's Morris و Twelve Men's Morris طراحی شده است. باید توجه داشت که پایگاه داده برای قوانین استاندارد این بازی بهینه‌سازی شده است؛ بنابراین، استفاده از آن در مجموعه قوانین غیراستاندارد ممکن است باعث کاهش قدرت بازی شود.
+این ویکی به منظور راهنمایی کاربران برای دانلود و استفاده از [پایگاه داده ایده‌آل](https://www.inf.u-szeged.hu/~danner/mills/index.php) برای بازی‌های Nine Men's Morris و Twelve Men's Morris طراحی شده است. باید توجه داشت که پایگاه داده برای قوانین استاندارد این بازی بهینه‌سازی شده است؛ بنابراین، استفاده از آن در مجموعه قوانین غیراستاندارد ممکن است باعث کاهش قدرت بازی شود.
 
 ## دانلود پایگاه داده
 
 لینک دانلود پایگاه داده: برای دانلود پایگاه داده ایده‌آل، روی لینک زیر کلیک کنید تا فایل تورنت دانلود شود.
 
-- [پایگاه داده فوق‌العاده قوی استاندارد](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 گیگابایت فشرده، 78 گیگابایت غیرفشرده) - این فایل پایگاه داده کامل بسیار بزرگ است. برای تجربه اولیه، ممکن است با این نسخه کوچکتر شروع کنید: [strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip) (نسخه بسیار کوچک).
-- [پایگاه داده فوق‌العاده قوی Morabaraba (FBD)](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (41 گیگابایت فشرده، 324 گیگابایت غیرفشرده) (FBD به معنای این است که یک صفحه کامل منجر به مساوی می‌شود)
-- [پایگاه داده بسیار قوی لسکر موریس](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Lasker_Ultra-strong_1.1.0.torrent) (۵۹ گیگابایت فشرده، ۳۸۹ گیگابایت غیرفشرده)
+- [پایگاه داده فوق‌العاده قوی استاندارد](https://www.inf.u-szeged.hu/~danner/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent) (12 گیگابایت فشرده، 78 گیگابایت غیرفشرده) - این فایل پایگاه داده کامل بسیار بزرگ است. برای تجربه اولیه، ممکن است با این نسخه کوچکتر شروع کنید: [strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip) (نسخه بسیار کوچک).
+- [پایگاه داده فوق‌العاده قوی Morabaraba (FBD)](https://www.inf.u-szeged.hu/~danner/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent) (41 گیگابایت فشرده، 324 گیگابایت غیرفشرده) (FBD به معنای این است که یک صفحه کامل منجر به مساوی می‌شود)
+- [پایگاه داده بسیار قوی لسکر موریس](https://www.inf.u-szeged.hu/~danner/mills/dl.php?file=Malom_Lasker_Ultra-strong_1.1.0.torrent) (۵۹ گیگابایت فشرده، ۳۸۹ گیگابایت غیرفشرده)
 
 دانلود فایل: از فایل تورنت دانلود شده برای تکمیل دانلود و دسترسی به فایل‌های پایگاه داده استفاده کنید.
 

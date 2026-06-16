@@ -8,9 +8,9 @@
 
 データベースのダウンロードリンク：以下のリンクから完璧なデータベースのシードファイルをダウンロードしてください。
 
-- [標準超強データベース](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent)（圧縮後12GB、解凍後78GB）- この完全なデータベースファイルは非常に大きいです。初めての体験として、この小さなバージョンから始めることができます：[strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip)（小さなバージョン）。
-- [Morabaraba (FBD) 超強データベース](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent)（圧縮後41GB、解凍後324GB）（FBDはフルボードドローを意味します）
-- [ラスカー・モリス超強力データベース](http://compalg.inf.elte.hu/~ggevay/mills/dl.php?file=Malom_Lasker_Ultra-strong_1.1.0.torrent) (圧縮時59GB、非圧縮時389GB)
+- [標準超強データベース](https://www.inf.u-szeged.hu/~danner/mills/dl.php?file=Malom_Standard_Ultra-strong_1.1.0.torrent)（圧縮後12GB、解凍後78GB）- この完全なデータベースファイルは非常に大きいです。初めての体験として、この小さなバージョンから始めることができます：[strong.zip](https://github.com/calcitem/Sanmill/files/15186398/strong.zip)（小さなバージョン）。
+- [Morabaraba (FBD) 超強データベース](https://www.inf.u-szeged.hu/~danner/mills/dl.php?file=Malom_Morabaraba_Ultra-strong_1.1.0.torrent)（圧縮後41GB、解凍後324GB）（FBDはフルボードドローを意味します）
+- [ラスカー・モリス超強力データベース](https://www.inf.u-szeged.hu/~danner/mills/dl.php?file=Malom_Lasker_Ultra-strong_1.1.0.torrent) (圧縮時59GB、非圧縮時389GB)
 
 ダウンロードファイル：ダウンロードしたシードファイルを使用してダウンロードを完了し、データベースファイルにアクセスします。
 
